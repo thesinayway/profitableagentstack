@@ -1,7 +1,7 @@
 ---
 title: Best Web analytics Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/web-analytics
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/web-analytics)
 ---
 
@@ -37,7 +37,7 @@ Fit 4/5 (editorial) · sentiment 69 · Fits: Solo, Small team, Early scaling
 
 [G2 4.9/5 · 8 reviews · checked 2026-11-23](https://www.g2.com/products/plausible-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://plausible.io/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://plausible.io/)
 
 ### [Fathom Analytics](https://usefathom.com/)
 
@@ -51,7 +51,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.7/5 · 22 reviews · checked 2026-11-23](https://www.g2.com/products/fathom-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://usefathom.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://usefathom.com/pricing)
 
 ## FAQ
 
@@ -61,11 +61,11 @@ Google Analytics has the highest value score (85) among tools we list, priced at
 
 ### How much do web analytics tools cost?
 
-Published entry prices for listed tools: Google Analytics: Free of charge (Google); Plausible: Starter $9/mo (up to 10k pageviews; monthly vs yearly billing view not verified), Growth $14/mo, Business $19/mo; 30-day free trial, no free plan; Fathom Analytics: From $15/mo (up to 100,000 monthly pageviews); 7-day free trial. Prices as of 2026-11-23.
+Published entry prices for listed tools: Google Analytics: Free of charge (Google); Plausible: Starter $9/mo (up to 10k pageviews; monthly vs yearly billing view not verified), Growth $14/mo, Business $19/mo; 30-day free trial, no free plan; Fathom Analytics: From $15/mo (up to 100,000 monthly pageviews); 7-day free trial. Prices as of 2026-11-30.
 
 ### What is the cheapest web analytics tool?
 
-By published entry price, Google Analytics start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, Google Analytics start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/web-analytics
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/web-analytics

@@ -1,7 +1,7 @@
 ---
 title: AI GTM Stack for Small GTM team (2–5 GTM people): Cost & Tools | Profitable Agent Stack
 url: https://profitableagentstack.com/stages/small-gtm-team
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/stages/small-gtm-team)
 ---
 
@@ -13,7 +13,7 @@ license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" a
 
 # Small GTM team: AI GTM stack for 2–5 GTM people, about $106/mo
 
-About $106/mo + €38 Waalaxy (2 users) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-23 (per tool). Assumptions: 3 GTM people, 2 LinkedIn users, ~5,000 emails/mo, monthly billing, entry tiers. Waalaxy is priced per user in euros and not converted. Actual cost depends on your usage, billing period, taxes and add-ons.
+About $106/mo + €38 Waalaxy (2 users) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 3 GTM people, 2 LinkedIn users, ~5,000 emails/mo, monthly billing, entry tiers. Waalaxy is priced per user in euros and not converted. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ## Who this is for
 
@@ -42,7 +42,7 @@ One tool per job, no paid overlap. Each pick weighs two things: its value score 
 | Web analytics | **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** value 85 · best in category | Free | $0 | Free web analytics; add product/funnel analytics later. |
 | **Estimated total $106 + €38 Waalaxy (2 users) | |** | | |
 
-Math: $49 + $47 + $10 = $106.00/mo + €38 Waalaxy (2 users). Assumptions: 3 GTM people, 2 LinkedIn users, ~5,000 emails/mo, monthly billing, entry tiers. Waalaxy is priced per user in euros and not converted. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-23 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
+Math: $49 + $47 + $10 = $106.00/mo + €38 Waalaxy (2 users). Assumptions: 3 GTM people, 2 LinkedIn users, ~5,000 emails/mo, monthly billing, entry tiers. Waalaxy is priced per user in euros and not converted. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-30 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
 
 ## CRM for this team size (separate from the stack)
 
@@ -212,7 +212,7 @@ Fit 5/5 (editorial) · sentiment 90 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 4,167 reviews · checked 2026-11-23](https://www.g2.com/products/instantly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://instantly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://instantly.ai/pricing)
 
 ### [HeyGen](https://www.heygen.com/)
 
@@ -334,7 +334,7 @@ Fit 4/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
 
 [G2 4.5/5 · 1,747 reviews · checked 2026-11-23](https://www.g2.com/products/waalaxy/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.waalaxy.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.waalaxy.com/pricing)
 
 ### [RB2B](https://profitableagentstack.com/go/rb2b/) affiliate
 
@@ -396,7 +396,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.5/5 · 564 reviews · checked 2026-11-23](https://www.g2.com/products/circle-so-circle/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://circle.so/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://circle.so/pricing)
 
 ### [Google Analytics](https://marketingplatform.google.com/about/analytics/)
 
@@ -426,7 +426,7 @@ Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
 
 [G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.close.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.close.com/pricing)
 
 ### [Smartlead](https://profitableagentstack.com/go/smartlead/) affiliate
 
@@ -442,7 +442,7 @@ Fit 4/5 (editorial) · sentiment 70 · Fits: Solo, Small team, Early scaling
 
 [G2 4.4/5 · 478 reviews · checked 2026-11-23](https://www.g2.com/products/smartlead/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.smartlead.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.smartlead.ai/pricing)
 
 ### [Hunter](https://hunter.io/)
 
@@ -578,7 +578,7 @@ Fit 5/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/heyreach/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
 
 ### [Zoho CRM](https://www.zoho.com/crm/)
 
@@ -606,7 +606,7 @@ Fit 4/5 (editorial) · sentiment 77 · Fits: Solo, Small team, Early scaling
 
 [G2 4.6/5 · 173 reviews · checked 2026-11-23](https://www.g2.com/products/salesforge/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.salesforge.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.salesforge.ai/pricing)
 
 ### [Pipedrive](https://www.pipedrive.com/)
 
@@ -648,7 +648,7 @@ Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 1,572 reviews · checked 2026-11-23](https://www.g2.com/products/reply/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://reply.io/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://reply.io/pricing/)
 
 ### [Regie.ai](https://www.regie.ai/)
 
@@ -676,7 +676,7 @@ Fit 4/5 (editorial) · sentiment 69 · Fits: Solo, Small team, Early scaling
 
 [G2 4.9/5 · 8 reviews · checked 2026-11-23](https://www.g2.com/products/plausible-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://plausible.io/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://plausible.io/)
 
 ### [Swan AI](https://www.getswan.com/)
 
@@ -690,7 +690,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.getswan.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.getswan.com/pricing)
 
 ### [Origami](https://origami.chat/)
 
@@ -704,7 +704,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://origami.chat/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://origami.chat/pricing)
 
 ### [Rox](https://www.rox.com/)
 
@@ -718,7 +718,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.rox.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.rox.com/pricing)
 
 ### [folk](https://www.folk.app/)
 
@@ -732,7 +732,7 @@ Fit 3/5 (editorial) · sentiment 74 · Fits: Solo, Small team
 
 [G2 4.5/5 · 347 reviews · checked 2026-11-23](https://www.g2.com/products/folk-folk/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.folk.app/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.folk.app/pricing)
 
 ### [Copper](https://www.copper.com/)
 
@@ -760,7 +760,7 @@ Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 2,790 reviews · checked 2026-11-23](https://www.g2.com/products/lemlist/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
 
 ### [Postiz](https://postiz.com/)
 
@@ -776,7 +776,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 51 reviews · checked 2026-11-23](https://www.g2.com/products/postiz/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://postiz.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://postiz.com/pricing)
 
 ### [Fathom Analytics](https://usefathom.com/)
 
@@ -790,7 +790,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.7/5 · 22 reviews · checked 2026-11-23](https://www.g2.com/products/fathom-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://usefathom.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://usefathom.com/pricing)
 
 ### [Expandi](https://expandi.io/)
 
@@ -804,7 +804,7 @@ Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling
 
 [G2 4.3/5 · 195 reviews · checked 2026-11-23](https://www.g2.com/products/expandi-io/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://expandi.io/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://expandi.io/pricing/)
 
 ### [Lightfield](https://lightfield.app/)
 
@@ -818,7 +818,7 @@ Fit 3/5 (editorial) · sentiment 72 · Fits: Solo, Small team
 
 [G2 5.0/5 · 12 reviews · checked 2026-11-23](https://www.g2.com/products/lightfield/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://lightfield.app/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://lightfield.app/pricing)
 
 ### [Woodpecker](https://profitableagentstack.com/go/woodpecker/) affiliate
 
@@ -934,7 +934,7 @@ Prices as of 2026-11-23, verify with vendor. [Pricing source](https://day.ai/pri
 
 ### How much does an AI GTM stack cost for 2–5 GTM people (small gtm team)?
 
-About $106/mo + €38 Waalaxy (2 users) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-23 (per tool). Assumptions: 3 GTM people, 2 LinkedIn users, ~5,000 emails/mo, monthly billing, entry tiers. Waalaxy is priced per user in euros and not converted. Actual cost depends on your usage, billing period, taxes and add-ons.
+About $106/mo + €38 Waalaxy (2 users) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 3 GTM people, 2 LinkedIn users, ~5,000 emails/mo, monthly billing, entry tiers. Waalaxy is priced per user in euros and not converted. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ### What is included in the recommended stack?
 
@@ -945,4 +945,4 @@ Apollo (List building & lead data), Hunter (Enrichment & verification), Instantl
 No. They are estimates from vendor pricing pages and can change at any time. Always verify with the vendor before buying.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/small-gtm-team
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/small-gtm-team

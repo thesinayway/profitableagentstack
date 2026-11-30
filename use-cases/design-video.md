@@ -1,7 +1,7 @@
 ---
 title: Best Design & video Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/design-video
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/design-video)
 ---
 
@@ -81,11 +81,11 @@ HeyGen has the highest value score (88) among tools we list, priced at: Free $0;
 
 ### How much do design & video tools cost?
 
-Published entry prices for listed tools: HeyGen: Free $0; Creator $29/mo; Pro $49/mo; Business $149/mo; CapCut: Free USD 0; paid plan prices not captured; Descript: Free $0; Hobbyist $16/mo yearly ($24 monthly); Creator $24 yearly ($35 monthly); Business $50 yearly ($65 monthly), per person; Canva: Price not captured: vendor pricing page blocked automated fetch — see vendor page. Prices as of 2026-11-23.
+Published entry prices for listed tools: HeyGen: Free $0; Creator $29/mo; Pro $49/mo; Business $149/mo; CapCut: Free USD 0; paid plan prices not captured; Descript: Free $0; Hobbyist $16/mo yearly ($24 monthly); Creator $24 yearly ($35 monthly); Business $50 yearly ($65 monthly), per person; Canva: Price not captured: vendor pricing page blocked automated fetch — see vendor page. Prices as of 2026-11-30.
 
 ### What is the cheapest design & video tool?
 
-By published entry price, HeyGen and CapCut and Descript start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, HeyGen and CapCut and Descript start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/design-video
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/design-video

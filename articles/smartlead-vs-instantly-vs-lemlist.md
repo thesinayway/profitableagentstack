@@ -1,7 +1,7 @@
 ---
 title: Smartlead vs Instantly vs lemlist: which outbound tool fits a small GTM team? | Profitable Agent Stack
 url: https://profitableagentstack.com/articles/smartlead-vs-instantly-vs-lemlist
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/articles/smartlead-vs-instantly-vs-lemlist)
 ---
 
@@ -56,4 +56,4 @@ List prices last verified 2026-11-23. Always verify with the vendor. General inf
 Published Nov 24, 2026
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/smartlead-vs-instantly-vs-lemlist
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/smartlead-vs-instantly-vs-lemlist

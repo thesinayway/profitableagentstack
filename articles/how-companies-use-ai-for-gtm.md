@@ -1,7 +1,7 @@
 ---
 title: How real companies use AI for GTM (sourced results) | Profitable Agent Stack
 url: https://profitableagentstack.com/articles/how-companies-use-ai-for-gtm
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/articles/how-companies-use-ai-for-gtm)
 ---
 
@@ -135,4 +135,4 @@ Prices in our directory were last verified 2026-11-23. Always verify with the ve
 Published Nov 24, 2026
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/how-companies-use-ai-for-gtm
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/how-companies-use-ai-for-gtm

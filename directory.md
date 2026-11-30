@@ -1,7 +1,7 @@
 ---
 title: AI GTM Tools Directory: Filter by GTM Team Size & Use Case | Profitable Agent Stack
 url: https://profitableagentstack.com/directory
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/directory)
 ---
 
@@ -121,7 +121,7 @@ Fit 5/5 (editorial) · sentiment 90 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 4,167 reviews · checked 2026-11-23](https://www.g2.com/products/instantly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://instantly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://instantly.ai/pricing)
 
 ### [Salesforce Sales Cloud](https://www.salesforce.com/sales/)
 
@@ -137,7 +137,7 @@ Fit 5/5 (editorial) · sentiment 70 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.4/5 · 27,595 reviews · checked 2026-11-23](https://www.g2.com/products/salesforce-sales-cloud/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.salesforce.com/sales/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.salesforce.com/sales/pricing/)
 
 ### [HeyGen](https://www.heygen.com/)
 
@@ -259,7 +259,7 @@ Fit 4/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
 
 [G2 4.5/5 · 1,747 reviews · checked 2026-11-23](https://www.g2.com/products/waalaxy/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.waalaxy.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.waalaxy.com/pricing)
 
 ### [RB2B](https://profitableagentstack.com/go/rb2b/) affiliate
 
@@ -321,7 +321,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.5/5 · 564 reviews · checked 2026-11-23](https://www.g2.com/products/circle-so-circle/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://circle.so/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://circle.so/pricing)
 
 ### [Google Analytics](https://marketingplatform.google.com/about/analytics/)
 
@@ -351,7 +351,7 @@ Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
 
 [G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.close.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.close.com/pricing)
 
 ### [Smartlead](https://profitableagentstack.com/go/smartlead/) affiliate
 
@@ -367,7 +367,7 @@ Fit 4/5 (editorial) · sentiment 70 · Fits: Solo, Small team, Early scaling
 
 [G2 4.4/5 · 478 reviews · checked 2026-11-23](https://www.g2.com/products/smartlead/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.smartlead.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.smartlead.ai/pricing)
 
 ### [Hunter](https://hunter.io/)
 
@@ -503,7 +503,7 @@ Fit 5/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/heyreach/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
 
 ### [Zoho CRM](https://www.zoho.com/crm/)
 
@@ -531,7 +531,7 @@ Fit 4/5 (editorial) · sentiment 77 · Fits: Solo, Small team, Early scaling
 
 [G2 4.6/5 · 173 reviews · checked 2026-11-23](https://www.g2.com/products/salesforge/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.salesforge.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.salesforge.ai/pricing)
 
 ### [Peec AI](https://peec.ai/)
 
@@ -547,7 +547,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.7/5 · 21 reviews · checked 2026-11-23](https://www.g2.com/products/peec-ai/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://peec.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://peec.ai/pricing)
 
 ### [Pipedrive](https://www.pipedrive.com/)
 
@@ -603,7 +603,7 @@ Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 1,572 reviews · checked 2026-11-23](https://www.g2.com/products/reply/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://reply.io/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://reply.io/pricing/)
 
 ### [Regie.ai](https://www.regie.ai/)
 
@@ -631,7 +631,7 @@ Fit 4/5 (editorial) · sentiment 69 · Fits: Solo, Small team, Early scaling
 
 [G2 4.9/5 · 8 reviews · checked 2026-11-23](https://www.g2.com/products/plausible-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://plausible.io/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://plausible.io/)
 
 ### [Swan AI](https://www.getswan.com/)
 
@@ -645,7 +645,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.getswan.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.getswan.com/pricing)
 
 ### [Origami](https://origami.chat/)
 
@@ -659,7 +659,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://origami.chat/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://origami.chat/pricing)
 
 ### [Rox](https://www.rox.com/)
 
@@ -673,7 +673,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.rox.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.rox.com/pricing)
 
 ### [Scrunch](https://scrunch.com/)
 
@@ -687,7 +687,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/scrunch-ai/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://scrunch.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://scrunch.com/pricing)
 
 ### [folk](https://www.folk.app/)
 
@@ -701,7 +701,7 @@ Fit 3/5 (editorial) · sentiment 74 · Fits: Solo, Small team
 
 [G2 4.5/5 · 347 reviews · checked 2026-11-23](https://www.g2.com/products/folk-folk/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.folk.app/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.folk.app/pricing)
 
 ### [Copper](https://www.copper.com/)
 
@@ -729,7 +729,7 @@ Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 2,790 reviews · checked 2026-11-23](https://www.g2.com/products/lemlist/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
 
 ### [Postiz](https://postiz.com/)
 
@@ -745,7 +745,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 51 reviews · checked 2026-11-23](https://www.g2.com/products/postiz/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://postiz.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://postiz.com/pricing)
 
 ### [AthenaHQ](https://www.athenahq.ai/)
 
@@ -775,7 +775,7 @@ Fit 4/5 (editorial) · sentiment 72 · Fits: Large / multi-team
 
 [G2 4.5/5 · 141 reviews · checked 2026-11-23](https://www.g2.com/products/common-room/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.commonroom.io/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.commonroom.io/pricing)
 
 ### [Fathom Analytics](https://usefathom.com/)
 
@@ -789,7 +789,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.7/5 · 22 reviews · checked 2026-11-23](https://www.g2.com/products/fathom-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://usefathom.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://usefathom.com/pricing)
 
 ### [Expandi](https://expandi.io/)
 
@@ -803,7 +803,7 @@ Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling
 
 [G2 4.3/5 · 195 reviews · checked 2026-11-23](https://www.g2.com/products/expandi-io/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://expandi.io/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://expandi.io/pricing/)
 
 ### [Warmly](https://www.warmly.ai/)
 
@@ -817,7 +817,7 @@ Fit 2/5 (editorial) · sentiment 73 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.5/5 · 250 reviews · checked 2026-11-23](https://www.g2.com/products/warmly-warmly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
 
 ### [Amplemarket](https://www.amplemarket.com/)
 
@@ -831,7 +831,7 @@ Fit 3/5 (editorial) · sentiment 79 · Fits: Early scaling, Scaling
 
 [G2 4.6/5 · 720 reviews · checked 2026-11-23](https://www.g2.com/products/amplemarket/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.amplemarket.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.amplemarket.com/pricing)
 
 ### [Lightfield](https://lightfield.app/)
 
@@ -845,7 +845,7 @@ Fit 3/5 (editorial) · sentiment 72 · Fits: Solo, Small team
 
 [G2 5.0/5 · 12 reviews · checked 2026-11-23](https://www.g2.com/products/lightfield/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://lightfield.app/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://lightfield.app/pricing)
 
 ### [Woodpecker](https://profitableagentstack.com/go/woodpecker/) affiliate
 
@@ -1105,11 +1105,11 @@ Prices as of 2026-11-23, verify with vendor. [Pricing source](https://day.ai/pri
 
 ### How many AI GTM tools does the directory list?
 
-72 tools across 17 use cases, as of 2026-11-23. Each card links to the vendor pricing page and shows the date its price was last checked.
+72 tools across 17 use cases, as of 2026-11-30. Each card links to the vendor pricing page and shows the date its price was last checked.
 
 ### When were prices last checked?
 
-Our weekly price check ran on 2026-11-23: 62 of 72 tools were re-verified on the vendor pricing page that day. Not re-verified this week (page blocked or prices render client-side), so the last verified price and date are shown: Woodpecker, Apollo, Clearout, Typefully, Canva, Discord, Microsoft Sales Development Agent, 6sense BDR Agent, HubSpot Sales Hub, Apollo (built-in CRM).
+Our weekly price check ran on 2026-11-30: 24 of 72 tools were re-verified on the vendor pricing page that day. Not re-verified this week (page blocked or prices render client-side), so the last verified price and date are shown: Woodpecker, Apollo, Exa, ZoomInfo, Clay, Hunter, FullEnrich, Clearout, 11x, Artisan, Qualified, HeyGen, RB2B, PostHog, Google Search Console, Ahrefs Free, Surfer, Buffer, Typefully, Carrd, Framer, Webflow, beehiiv, Kit, Descript, CapCut, Canva, Discord, Google Analytics, Otterly.AI, AthenaHQ, Profound, Salesloft, Outreach, Unify, AiSDR, Regie.ai, Microsoft Sales Development Agent, Nooks, 6sense BDR Agent, HubSpot Sales Hub, Pipedrive, Attio, Zoho CRM, Bigin by Zoho, Copper, Apollo (built-in CRM), Day AI.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/directory
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/directory

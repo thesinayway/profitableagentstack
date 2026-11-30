@@ -1,7 +1,7 @@
 ---
 title: About | Profitable Agent Stack
 url: https://profitableagentstack.com/about
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/about)
 ---
 
@@ -31,4 +31,4 @@ The site is operated by The Sinay Way LLC as part of its advisory services. [Adv
 [Contact](https://profitableagentstack.com/contact). Corrections and takedowns are on the [corrections page](https://profitableagentstack.com/corrections).
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/about
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/about

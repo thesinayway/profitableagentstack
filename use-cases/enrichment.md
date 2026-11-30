@@ -1,7 +1,7 @@
 ---
 title: Best Enrichment & verification Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/enrichment
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/enrichment)
 ---
 
@@ -81,11 +81,11 @@ Clay has the highest value score (95) among tools we list, priced at: Free plan 
 
 ### How much do enrichment & verification tools cost?
 
-Published entry prices for listed tools: Clay: Free plan (500 actions/mo); Launch $167/mo (annual-billing view; $185 monthly), Growth $446/mo (annual-billing view; $495 monthly), both usage-based on actions and data credits; Enterprise custom (SSO/SAML, SCIM, RBAC, IP allowlists, custom DPA); FullEnrich: Free trial; Pro 15K credits $720/mo; other credit tiers on page; Hunter: Free (50 credits); Starter $49/mo monthly ($34 annual); Growth $149 ($104); Scale $299 ($209); Clearout: Price not captured automatically (page renders prices client-side); vendor FAQ mentions 100 free credits to evaluate and monthly, annual and pay-as-you-go options — see vendor page. Prices as of 2026-11-23.
+Published entry prices for listed tools: Clay: Free plan (500 actions/mo); Launch $167/mo (annual-billing view; $185 monthly), Growth $446/mo (annual-billing view; $495 monthly), both usage-based on actions and data credits; Enterprise custom (SSO/SAML, SCIM, RBAC, IP allowlists, custom DPA); FullEnrich: Free trial; Pro 15K credits $720/mo; other credit tiers on page; Hunter: Free (50 credits); Starter $49/mo monthly ($34 annual); Growth $149 ($104); Scale $299 ($209); Clearout: Price not captured automatically (page renders prices client-side); vendor FAQ mentions 100 free credits to evaluate and monthly, annual and pay-as-you-go options — see vendor page. Prices as of 2026-11-30.
 
 ### What is the cheapest enrichment & verification tool?
 
-By published entry price, Clay and FullEnrich and Hunter start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, Clay and FullEnrich and Hunter start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/enrichment
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/enrichment

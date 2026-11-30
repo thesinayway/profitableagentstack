@@ -1,7 +1,7 @@
 ---
 title: Best Signals, intent & analytics Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/signals
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/signals)
 ---
 
@@ -57,7 +57,7 @@ Fit 4/5 (editorial) · sentiment 72 · Fits: Large / multi-team
 
 [G2 4.5/5 · 141 reviews · checked 2026-11-23](https://www.g2.com/products/common-room/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.commonroom.io/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.commonroom.io/pricing)
 
 ### [Warmly](https://www.warmly.ai/)
 
@@ -71,7 +71,7 @@ Fit 2/5 (editorial) · sentiment 73 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.5/5 · 250 reviews · checked 2026-11-23](https://www.g2.com/products/warmly-warmly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
 
 ## FAQ
 
@@ -81,11 +81,11 @@ RB2B has the highest value score (85) among tools we list, priced at: Free $0; S
 
 ### How much do signals, intent & analytics tools cost?
 
-Published entry prices for listed tools: RB2B: Free $0; Starter $79/mo; Pro from $149; Pro+ from $199; PostHog: Free monthly allowance (e.g. 1M analytics events), then usage-based; Common Room: Essential $2,500/mo billed annually (5 seats); Warmly: AI web de-anonymization from $10,000/yr; Inbound Chat $20,000/yr; AI Inbound Autopilot $30,000/yr; Signals add-on $10,000/yr. Prices as of 2026-11-23.
+Published entry prices for listed tools: RB2B: Free $0; Starter $79/mo; Pro from $149; Pro+ from $199; PostHog: Free monthly allowance (e.g. 1M analytics events), then usage-based; Common Room: Essential $2,500/mo billed annually (5 seats); Warmly: AI web de-anonymization from $10,000/yr; Inbound Chat $20,000/yr; AI Inbound Autopilot $30,000/yr; Signals add-on $10,000/yr. Prices as of 2026-11-30.
 
 ### What is the cheapest signals, intent & analytics tool?
 
-By published entry price, RB2B and PostHog start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, RB2B and PostHog start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/signals
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/signals

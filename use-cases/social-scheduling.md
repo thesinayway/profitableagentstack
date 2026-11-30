@@ -1,7 +1,7 @@
 ---
 title: Best Social scheduling Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/social-scheduling
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/social-scheduling)
 ---
 
@@ -53,7 +53,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 51 reviews · checked 2026-11-23](https://www.g2.com/products/postiz/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://postiz.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://postiz.com/pricing)
 
 ## FAQ
 
@@ -63,11 +63,11 @@ Buffer has the highest value score (83) among tools we list, priced at: Free: up
 
 ### How much do social scheduling tools cost?
 
-Published entry prices for listed tools: Buffer: Free: up to 3 channels; Essentials $5/mo per channel and Team $10/mo per channel (billed-yearly view: $60/yr and $120/yr per channel); vendor says annual billing saves 20%, monthly price not captured; Typefully: Free plan available; paid plan prices not captured; Postiz: Standard $29/mo, Team $39, Pro $49, Ultimate $99. Prices as of 2026-11-23.
+Published entry prices for listed tools: Buffer: Free: up to 3 channels; Essentials $5/mo per channel and Team $10/mo per channel (billed-yearly view: $60/yr and $120/yr per channel); vendor says annual billing saves 20%, monthly price not captured; Typefully: Free plan available; paid plan prices not captured; Postiz: Standard $29/mo, Team $39, Pro $49, Ultimate $99. Prices as of 2026-11-30.
 
 ### What is the cheapest social scheduling tool?
 
-By published entry price, Buffer and Typefully start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, Buffer and Typefully start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/social-scheduling
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/social-scheduling

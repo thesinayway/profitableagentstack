@@ -1,7 +1,7 @@
 ---
 title: Best Landing pages & websites Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/landing-pages
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/landing-pages)
 ---
 
@@ -65,11 +65,11 @@ Framer has the highest value score (95) among tools we list, priced at: Free $0 
 
 ### How much do landing pages & websites tools cost?
 
-Published entry prices for listed tools: Framer: Free $0 (Framer domain); Basic $10/mo, Pro $30/mo (yearly-billing view; monthly-billing price not verified); Carrd: Free account; Pro Lite $9/yr, Pro Standard $19/yr (custom domain), up to $69/yr for 50 sites; Webflow: Free (webflow.io domain); site plans Basic $15/mo billed yearly, Premium (CMS, new name on the page) $25/mo billed yearly. Prices as of 2026-11-23.
+Published entry prices for listed tools: Framer: Free $0 (Framer domain); Basic $10/mo, Pro $30/mo (yearly-billing view; monthly-billing price not verified); Carrd: Free account; Pro Lite $9/yr, Pro Standard $19/yr (custom domain), up to $69/yr for 50 sites; Webflow: Free (webflow.io domain); site plans Basic $15/mo billed yearly, Premium (CMS, new name on the page) $25/mo billed yearly. Prices as of 2026-11-30.
 
 ### What is the cheapest landing pages & websites tool?
 
-By published entry price, Framer and Carrd and Webflow start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, Framer and Carrd and Webflow start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/landing-pages
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/landing-pages

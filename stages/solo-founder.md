@@ -1,7 +1,7 @@
 ---
 title: AI GTM Stack for Solo founder (1 GTM person): Cost & Tools | Profitable Agent Stack
 url: https://profitableagentstack.com/stages/solo-founder
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/stages/solo-founder)
 ---
 
@@ -13,7 +13,7 @@ license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" a
 
 # Solo founder: AI GTM stack for 1 GTM person, about $41/mo
 
-About $41/mo + €19 Waalaxy for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-23 (per tool). Assumptions: 1 GTM person, 1 LinkedIn account, light volume. Hunter's free plan (50 credits/mo) caps how many new emails you can find; move up when you outgrow it. Monthly billing, entry tiers; Carrd is priced yearly ÷ 12. Actual cost depends on your usage, billing period, taxes and add-ons.
+About $41/mo + €19 Waalaxy for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 1 GTM person, 1 LinkedIn account, light volume. Hunter's free plan (50 credits/mo) caps how many new emails you can find; move up when you outgrow it. Monthly billing, entry tiers; Carrd is priced yearly ÷ 12. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ## Who this is for
 
@@ -39,7 +39,7 @@ One tool per job, no paid overlap. Each pick weighs two things: its value score 
 | Web analytics | **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** value 85 · best in category | Free | $0 | Free and good enough for basic traffic and source tracking at this size. |
 | **Estimated total $41 + €19 Waalaxy | |** | | |
 
-Math: $39 + $1.58 = $40.58/mo (shown as $41) + €19 Waalaxy. Assumptions: 1 GTM person, 1 LinkedIn account, light volume. Hunter's free plan (50 credits/mo) caps how many new emails you can find; move up when you outgrow it. Monthly billing, entry tiers; Carrd is priced yearly ÷ 12. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-23 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
+Math: $39 + $1.58 = $40.58/mo (shown as $41) + €19 Waalaxy. Assumptions: 1 GTM person, 1 LinkedIn account, light volume. Hunter's free plan (50 credits/mo) caps how many new emails you can find; move up when you outgrow it. Monthly billing, entry tiers; Carrd is priced yearly ÷ 12. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-30 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
 
 ## CRM for this team size (separate from the stack)
 
@@ -184,7 +184,7 @@ Fit 5/5 (editorial) · sentiment 90 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 4,167 reviews · checked 2026-11-23](https://www.g2.com/products/instantly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://instantly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://instantly.ai/pricing)
 
 ### [HeyGen](https://www.heygen.com/)
 
@@ -276,7 +276,7 @@ Fit 4/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
 
 [G2 4.5/5 · 1,747 reviews · checked 2026-11-23](https://www.g2.com/products/waalaxy/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.waalaxy.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.waalaxy.com/pricing)
 
 ### [RB2B](https://profitableagentstack.com/go/rb2b/) affiliate
 
@@ -352,7 +352,7 @@ Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
 
 [G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.close.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.close.com/pricing)
 
 ### [Smartlead](https://profitableagentstack.com/go/smartlead/) affiliate
 
@@ -368,7 +368,7 @@ Fit 4/5 (editorial) · sentiment 70 · Fits: Solo, Small team, Early scaling
 
 [G2 4.4/5 · 478 reviews · checked 2026-11-23](https://www.g2.com/products/smartlead/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.smartlead.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.smartlead.ai/pricing)
 
 ### [Hunter](https://hunter.io/)
 
@@ -486,7 +486,7 @@ Fit 4/5 (editorial) · sentiment 77 · Fits: Solo, Small team, Early scaling
 
 [G2 4.6/5 · 173 reviews · checked 2026-11-23](https://www.g2.com/products/salesforge/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.salesforge.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.salesforge.ai/pricing)
 
 ### [Pipedrive](https://www.pipedrive.com/)
 
@@ -542,7 +542,7 @@ Fit 4/5 (editorial) · sentiment 69 · Fits: Solo, Small team, Early scaling
 
 [G2 4.9/5 · 8 reviews · checked 2026-11-23](https://www.g2.com/products/plausible-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://plausible.io/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://plausible.io/)
 
 ### [Swan AI](https://www.getswan.com/)
 
@@ -556,7 +556,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.getswan.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.getswan.com/pricing)
 
 ### [Origami](https://origami.chat/)
 
@@ -570,7 +570,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://origami.chat/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://origami.chat/pricing)
 
 ### [Rox](https://www.rox.com/)
 
@@ -584,7 +584,7 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 
 No review data yet
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.rox.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.rox.com/pricing)
 
 ### [folk](https://www.folk.app/)
 
@@ -598,7 +598,7 @@ Fit 3/5 (editorial) · sentiment 74 · Fits: Solo, Small team
 
 [G2 4.5/5 · 347 reviews · checked 2026-11-23](https://www.g2.com/products/folk-folk/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.folk.app/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.folk.app/pricing)
 
 ### [Copper](https://www.copper.com/)
 
@@ -628,7 +628,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 51 reviews · checked 2026-11-23](https://www.g2.com/products/postiz/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://postiz.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://postiz.com/pricing)
 
 ### [Fathom Analytics](https://usefathom.com/)
 
@@ -642,7 +642,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.7/5 · 22 reviews · checked 2026-11-23](https://www.g2.com/products/fathom-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://usefathom.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://usefathom.com/pricing)
 
 ### [Expandi](https://expandi.io/)
 
@@ -656,7 +656,7 @@ Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling
 
 [G2 4.3/5 · 195 reviews · checked 2026-11-23](https://www.g2.com/products/expandi-io/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://expandi.io/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://expandi.io/pricing/)
 
 ### [Lightfield](https://lightfield.app/)
 
@@ -670,7 +670,7 @@ Fit 3/5 (editorial) · sentiment 72 · Fits: Solo, Small team
 
 [G2 5.0/5 · 12 reviews · checked 2026-11-23](https://www.g2.com/products/lightfield/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://lightfield.app/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://lightfield.app/pricing)
 
 ### [Woodpecker](https://profitableagentstack.com/go/woodpecker/) affiliate
 
@@ -770,7 +770,7 @@ Prices as of 2026-11-23, verify with vendor. [Pricing source](https://day.ai/pri
 
 ### How much does an AI GTM stack cost for 1 GTM person (solo founder)?
 
-About $41/mo + €19 Waalaxy for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-23 (per tool). Assumptions: 1 GTM person, 1 LinkedIn account, light volume. Hunter's free plan (50 credits/mo) caps how many new emails you can find; move up when you outgrow it. Monthly billing, entry tiers; Carrd is priced yearly ÷ 12. Actual cost depends on your usage, billing period, taxes and add-ons.
+About $41/mo + €19 Waalaxy for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 1 GTM person, 1 LinkedIn account, light volume. Hunter's free plan (50 credits/mo) caps how many new emails you can find; move up when you outgrow it. Monthly billing, entry tiers; Carrd is priced yearly ÷ 12. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ### What is included in the recommended stack?
 
@@ -781,4 +781,4 @@ Apollo (List building & lead data), Hunter (Enrichment & verification), Smartlea
 No. They are estimates from vendor pricing pages and can change at any time. Always verify with the vendor before buying.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/solo-founder
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/solo-founder

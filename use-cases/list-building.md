@@ -1,7 +1,7 @@
 ---
 title: Best List building & lead data Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/list-building
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/list-building)
 ---
 
@@ -63,11 +63,11 @@ Apollo has the highest value score (97) among tools we list, priced at: Free Sta
 
 ### How much do list building & lead data tools cost?
 
-Published entry prices for listed tools: Apollo: Free Starter plan (no time limit; Apollo's FAQ calls it for 'exploring or very light usage'); Basic $49, Professional $79, Organization $119 per seat/mo billed annually (Organization: 3-seat minimum, SSO listed in plan table); Custom plan for SSO, advanced security and custom volumes via sales; Exa: Free $10 credits/mo; Search from $4 per 1k requests (usage-based); ZoomInfo: Contact sales. Prices as of 2026-11-23.
+Published entry prices for listed tools: Apollo: Free Starter plan (no time limit; Apollo's FAQ calls it for 'exploring or very light usage'); Basic $49, Professional $79, Organization $119 per seat/mo billed annually (Organization: 3-seat minimum, SSO listed in plan table); Custom plan for SSO, advanced security and custom volumes via sales; Exa: Free $10 credits/mo; Search from $4 per 1k requests (usage-based); ZoomInfo: Contact sales. Prices as of 2026-11-30.
 
 ### What is the cheapest list building & lead data tool?
 
-By published entry price, Apollo and Exa start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-23; verify with the vendor.
+By published entry price, Apollo and Exa start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/list-building
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/list-building

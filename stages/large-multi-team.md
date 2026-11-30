@@ -1,7 +1,7 @@
 ---
 title: AI GTM Stack for Large / multi-team (40+ GTM people): Cost & Tools | Profitable Agent Stack
 url: https://profitableagentstack.com/stages/large-multi-team
-last_verified: 2026-11-23
+last_verified: 2026-11-30
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/stages/large-multi-team)
 ---
 
@@ -13,7 +13,7 @@ license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" a
 
 # Large / multi-team: AI GTM stack for 40+ GTM people, at least $7,587/mo
 
-About at least $7,587/mo (list-price floor) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-23 (per tool). Assumptions: 40+ GTM people across teams, 25 of them prospecting in Apollo (Organization, billed annually, 3-seat minimum), ~25 LinkedIn senders (HeyReach Agency tier), monthly list prices except Apollo and Common Room (billed annually, Common Room 5 seats). Clay is its Growth monthly list price; its Enterprise tier is custom. Salesloft (outbound) has no public price and counts as $0 here; expect a per-seat, annual quote with a seat minimum. Peec AI is Advanced's monthly list price; SSO needs its Enterprise quote. Enterprise tiers, SSO and security documents are quote-based. This total is a floor, not a quote. Actual cost depends on your usage, billing period, taxes and add-ons.
+About at least $7,587/mo (list-price floor) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 40+ GTM people across teams, 25 of them prospecting in Apollo (Organization, billed annually, 3-seat minimum), ~25 LinkedIn senders (HeyReach Agency tier), monthly list prices except Apollo and Common Room (billed annually, Common Room 5 seats). Clay is its Growth monthly list price; its Enterprise tier is custom. Salesloft (outbound) has no public price and counts as $0 here; expect a per-seat, annual quote with a seat minimum. Peec AI is Advanced's monthly list price; SSO needs its Enterprise quote. Enterprise tiers, SSO and security documents are quote-based. This total is a floor, not a quote. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ## Who this is for
 
@@ -45,7 +45,7 @@ One tool per job, no paid overlap. Each pick weighs two things: its value score 
 | Web analytics | **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** value 85 · best in category | Free | $0 | Website traffic and sources. |
 | **Estimated total at least $7,587 (list-price floor) | |** | | |
 
-Math: $2,975 + $495 + $999 + $2,500 + $49 + $495 + $49 + $25 = $7,587.00/mo (list-price floor). Assumptions: 40+ GTM people across teams, 25 of them prospecting in Apollo (Organization, billed annually, 3-seat minimum), ~25 LinkedIn senders (HeyReach Agency tier), monthly list prices except Apollo and Common Room (billed annually, Common Room 5 seats). Clay is its Growth monthly list price; its Enterprise tier is custom. Salesloft (outbound) has no public price and counts as $0 here; expect a per-seat, annual quote with a seat minimum. Peec AI is Advanced's monthly list price; SSO needs its Enterprise quote. Enterprise tiers, SSO and security documents are quote-based. This total is a floor, not a quote. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-23 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
+Math: $2,975 + $495 + $999 + $2,500 + $49 + $495 + $49 + $25 = $7,587.00/mo (list-price floor). Assumptions: 40+ GTM people across teams, 25 of them prospecting in Apollo (Organization, billed annually, 3-seat minimum), ~25 LinkedIn senders (HeyReach Agency tier), monthly list prices except Apollo and Common Room (billed annually, Common Room 5 seats). Clay is its Growth monthly list price; its Enterprise tier is custom. Salesloft (outbound) has no public price and counts as $0 here; expect a per-seat, annual quote with a seat minimum. Peec AI is Advanced's monthly list price; SSO needs its Enterprise quote. Enterprise tiers, SSO and security documents are quote-based. This total is a floor, not a quote. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-30 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
 
 ## CRM for this team size (separate from the stack)
 
@@ -210,7 +210,7 @@ Fit 5/5 (editorial) · sentiment 90 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 4,167 reviews · checked 2026-11-23](https://www.g2.com/products/instantly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://instantly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://instantly.ai/pricing)
 
 ### [Salesforce Sales Cloud](https://www.salesforce.com/sales/)
 
@@ -226,7 +226,7 @@ Fit 5/5 (editorial) · sentiment 70 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.4/5 · 27,595 reviews · checked 2026-11-23](https://www.g2.com/products/salesforce-sales-cloud/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.salesforce.com/sales/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.salesforce.com/sales/pricing/)
 
 ### [HeyGen](https://www.heygen.com/)
 
@@ -304,7 +304,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.5/5 · 564 reviews · checked 2026-11-23](https://www.g2.com/products/circle-so-circle/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://circle.so/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://circle.so/pricing)
 
 ### [Google Analytics](https://marketingplatform.google.com/about/analytics/)
 
@@ -384,7 +384,7 @@ Fit 5/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/heyreach/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
 
 ### [Peec AI](https://peec.ai/)
 
@@ -400,7 +400,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.7/5 · 21 reviews · checked 2026-11-23](https://www.g2.com/products/peec-ai/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://peec.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://peec.ai/pricing)
 
 ### [Reply.io](https://reply.io/)
 
@@ -414,7 +414,7 @@ Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 1,572 reviews · checked 2026-11-23](https://www.g2.com/products/reply/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://reply.io/pricing/)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://reply.io/pricing/)
 
 ### [Scrunch](https://scrunch.com/)
 
@@ -428,7 +428,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/scrunch-ai/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://scrunch.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://scrunch.com/pricing)
 
 ### [lemlist](https://profitableagentstack.com/go/lemlist/) affiliate
 
@@ -442,7 +442,7 @@ Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 2,790 reviews · checked 2026-11-23](https://www.g2.com/products/lemlist/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
 
 ### [Postiz](https://postiz.com/)
 
@@ -458,7 +458,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 51 reviews · checked 2026-11-23](https://www.g2.com/products/postiz/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://postiz.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://postiz.com/pricing)
 
 ### [AthenaHQ](https://www.athenahq.ai/)
 
@@ -488,7 +488,7 @@ Fit 4/5 (editorial) · sentiment 72 · Fits: Large / multi-team
 
 [G2 4.5/5 · 141 reviews · checked 2026-11-23](https://www.g2.com/products/common-room/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.commonroom.io/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.commonroom.io/pricing)
 
 ### [Fathom Analytics](https://usefathom.com/)
 
@@ -502,7 +502,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.7/5 · 22 reviews · checked 2026-11-23](https://www.g2.com/products/fathom-analytics/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://usefathom.com/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://usefathom.com/pricing)
 
 ### [Warmly](https://www.warmly.ai/)
 
@@ -516,7 +516,7 @@ Fit 2/5 (editorial) · sentiment 73 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.5/5 · 250 reviews · checked 2026-11-23](https://www.g2.com/products/warmly-warmly/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
+Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
 
 ### [ZoomInfo](https://www.zoominfo.com/)
 
@@ -682,7 +682,7 @@ Prices as of 2026-11-09, verify with vendor. [Pricing source](https://6sense.com
 
 ### How much does an AI GTM stack cost for 40+ GTM people (large / multi-team)?
 
-About at least $7,587/mo (list-price floor) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-23 (per tool). Assumptions: 40+ GTM people across teams, 25 of them prospecting in Apollo (Organization, billed annually, 3-seat minimum), ~25 LinkedIn senders (HeyReach Agency tier), monthly list prices except Apollo and Common Room (billed annually, Common Room 5 seats). Clay is its Growth monthly list price; its Enterprise tier is custom. Salesloft (outbound) has no public price and counts as $0 here; expect a per-seat, annual quote with a seat minimum. Peec AI is Advanced's monthly list price; SSO needs its Enterprise quote. Enterprise tiers, SSO and security documents are quote-based. This total is a floor, not a quote. Actual cost depends on your usage, billing period, taxes and add-ons.
+About at least $7,587/mo (list-price floor) for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 40+ GTM people across teams, 25 of them prospecting in Apollo (Organization, billed annually, 3-seat minimum), ~25 LinkedIn senders (HeyReach Agency tier), monthly list prices except Apollo and Common Room (billed annually, Common Room 5 seats). Clay is its Growth monthly list price; its Enterprise tier is custom. Salesloft (outbound) has no public price and counts as $0 here; expect a per-seat, annual quote with a seat minimum. Peec AI is Advanced's monthly list price; SSO needs its Enterprise quote. Enterprise tiers, SSO and security documents are quote-based. This total is a floor, not a quote. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ### What is included in the recommended stack?
 
@@ -693,4 +693,4 @@ Apollo (List building & lead data), Clay (Enrichment & verification), Salesloft 
 No. They are estimates from vendor pricing pages and can change at any time. Always verify with the vendor before buying.
 
 ---
-Prices are vendor list prices last verified 2026-11-23; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/large-multi-team
+Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/large-multi-team
