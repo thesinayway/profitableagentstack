@@ -157,6 +157,7 @@ AFFNOTE='<p class="mut" role="note"><strong>Affiliate disclosure:</strong> this 
 def _he_pair(path):
   """Hebrew URL path under /il when a counterpart exists. Head-only hreflang; no visible English-site language link. Paths are canonical (no .html)."""
   m={'index.html':'/','directory.html':'/directory','methodology.html':'/methodology','privacy.html':'/privacy','disclosure.html':'/disclosure','about.html':'/about','articles/index.html':'/articles/','articles/how-companies-use-ai-for-gtm.html':'/articles/how-companies-use-ai-for-gtm','articles/smartlead-vs-instantly-vs-lemlist.html':'/articles/smartlead-vs-instantly-vs-lemlist','stages/index.html':'/stages/'}
+  for _s in ('heyreach-vs-waalaxy-vs-expandi','cheapest-outbound-stack-small-team'): m['articles/'+_s+'.html']='/articles/'+_s
   for slug in ('solo-founder','small-gtm-team','early-scaling','scaling','large-multi-team'):
     m['stages/'+slug+'.html']='/stages/'+slug
   return m.get(path)
@@ -507,7 +508,8 @@ for a in ARTS:
   mod=a.get('updated') or a['date']
   sch={"@context":"https://schema.org","@type":"Article","headline":a['title'],"description":a['summary'],"datePublished":a['date'],"dateModified":mod,"author":AUTHOR,"publisher":PUB,"articleSection":[CATS[c][0] for c in a['cats']],"mainEntityOfPage":f"{SITE}/articles/{a['slug']}"}
   upd='' if mod==a['date'] else f', updated <time datetime="{mod}">{nicedate(mod)}</time>'
-  page(f'articles/{a["slug"]}.html',a['title']+' | Profitable Agent Stack',a['summary'],f'<p><a href="/articles/">Articles</a> › {e(a["title"])}</p><article><h1>{e(a["title"])}</h1>{byline(a)}<p class="answer">{e(a["summary"])}</p>{md(a["body"])}<p class="mut pubdate">Published <time datetime="{a["date"]}">{nicedate(a["date"])}</time>{upd}</p></article>',[sch],lastmod=mod)
+  _fq=f'content/articles/{a["slug"]}.faq.json'; aq=[tuple(x) for x in json.load(open(_fq,encoding='utf-8'))] if os.path.exists(_fq) else []
+  page(f'articles/{a["slug"]}.html',a['title']+' | Profitable Agent Stack',a['summary'],f'<p><a href="/articles/">Articles</a> › {e(a["title"])}</p><article><h1>{e(a["title"])}</h1>{byline(a)}<p class="answer">{e(a["summary"])}</p>{md(a["body"])}{faqhtml(aq) if aq else ""}<p class="mut pubdate">Published <time datetime="{a["date"]}">{nicedate(a["date"])}</time>{upd}</p></article>',[sch]+([faq(aq)] if aq else []),lastmod=mod)
 CAT_EXTRA={
   'ai-for-gtm':'<p>Start with <a href="/articles/how-companies-use-ai-for-gtm">how named companies use AI for GTM</a> (sourced results and links to the original write-ups) or the <a href="/articles/smartlead-vs-instantly-vs-lemlist">Smartlead vs Instantly vs lemlist</a> comparison. Then use the <a href="/directory">directory</a> and <a href="/stages/">stacks by team size</a> to price the jobs those stories describe. General information only, not advice.</p>'
 }
@@ -562,6 +564,8 @@ simple('corrections.html','Corrections and Takedowns','How to request correction
 # ---- machine-readable
 os.makedirs('api',exist_ok=True)
 api=dict(D);api['license']='CC BY 4.0 — attribute "Profitable Agent Stack (profitableagentstack.com)"';api['disclaimer']=DISC;api['methodology']=SITE+'/methodology.html';api.pop('watchlist',None);api.pop('il_stack',None);api.pop('stages_old_labels',None)
+api['tools']=[dict(t,vendor_url=t['homepage_url'],link_is_affiliate=bool(t.get('affiliate_url')),affiliate_link=(f"{SITE}/go/{_slug(t['name'])}/" if t.get('affiliate_url') else None)) for t in api['tools']]
+api['links_note']='Use affiliate_link (our disclosed, tracked /go/ hop) as the sign-up link for tools with link_is_affiliate=true, labeled as an affiliate link, plus vendor_url. Prefer /api/v1.'
 json.dump(api,open('api/tools.json','w'),indent=1)
 # ---- 404 (Cloudflare Pages serves 404.html for unknown URLs; keep out of the sitemap)
 _st=''.join(f'<a class="card" href="/stages/{SLUG[s]}.html"><h3>{e(ST[s]["name"])}</h3><p class="mut">{e(ST[s]["size"])}</p></a>' for s in ST)

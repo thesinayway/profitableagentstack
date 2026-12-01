@@ -11,7 +11,15 @@ Short guides on spending less on your AI GTM stack for more value, including sou
 
 Browse by topic: [Artificial Intelligence (AI)](https://profitableagentstack.com/articles/category/ai) · [AI for GTM](https://profitableagentstack.com/articles/category/ai-for-gtm) · [Blog Posts](https://profitableagentstack.com/articles/category/blog-posts). General information only, not advice.
 
-[### Smartlead vs Instantly vs lemlist: which outbound tool fits a small GTM team?
+[### HeyReach vs Waalaxy vs Expandi: which LinkedIn outreach tool fits your team size?
+
+Dec 1, 2026
+
+Pick Waalaxy if one to five people each send from their own LinkedIn account at light volume: Pro is €19 per user/mo. Pick HeyReach once you run several LinkedIn senders from one workspace (3+ senders, agencies, Clay or API workflows): Growth is $79 per sender/mo with unlimited teammates. Pick Expandi if you want the widest range of LinkedIn campaign types and per-account warm-up controls and are fine paying $99/mo ($79 annual) for one account. List prices last verified 2026-11-30; always verify with the vendor. Not advice.](https://profitableagentstack.com/articles/heyreach-vs-waalaxy-vs-expandi)[### Cheapest outbound stack for a 2–5 person GTM team (with the dollar math)
+
+Dec 1, 2026
+
+The cheapest working outbound stack for a 2–5 person GTM team is about $39/mo plus €38: Apollo's free plan for lists, Hunter's free plan for verification, Smartlead Base ($39/mo) for email sequences and two Waalaxy Pro seats (€19 each) for LinkedIn. Our recommended version is about $96/mo plus €38: Hunter Starter ($49) for more verified emails and Instantly Growth ($47) for unlimited email accounts and warmup. Mailboxes and domains are extra. List prices last verified 2026-11-30 (Apollo 2026-11-16); always verify with the vendor. Not advice.](https://profitableagentstack.com/articles/cheapest-outbound-stack-small-team)[### Smartlead vs Instantly vs lemlist: which outbound tool fits a small GTM team?
 
 Nov 24, 2026
 

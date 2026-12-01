@@ -31,12 +31,13 @@ curl -H "Accept: text/markdown" https://profitableagentstack.com/stages/small-gt
 | </api/v1/use-cases.json> | Use cases with best-value and lowest-price tools |
 | </api/v1/crm.json> | CRM pick and runner-up by team size (separate from stacks) |
 | </api/v1/releases.json> | New releases and price changes, with sources |
+| </api/v1/guides.json> | Buyer comparisons and guides with the tools each compares, sign-up links and vendor URLs |
 
 OpenAPI 3.1 spec: </openapi.json>. Errors are JSON problem details (RFC 9457) with `code`, `detail` and `resolution`. The original </api/tools.json> stays available.
 
 ## MCP server
 
-A read-only [Model Context Protocol](https://modelcontextprotocol.io/) server runs at `https://profitableagentstack.com/mcp` (Streamable HTTP, JSON responses, no auth). Tools: `search_tools`, `get_tool`, `get_stack`, `list_use_cases`, `get_crm_recommendation`. Add it to an MCP client as a remote server:
+A read-only [Model Context Protocol](https://modelcontextprotocol.io/) server runs at `https://profitableagentstack.com/mcp` (Streamable HTTP, JSON responses, no auth). Tools: `search_tools`, `get_tool`, `get_stack`, `list_use_cases`, `list_guides`, `get_crm_recommendation`. Add it to an MCP client as a remote server:
 
 ```
 {"mcpServers": {"profitable-agent-stack": {"url": "https://profitableagentstack.com/mcp"}}}
@@ -59,7 +60,7 @@ When a dated G2 rating is on file: value\_score (0-100) = round(0.5 x fit + 0.3 
 
 ## Use, limits and attribution
 
-Free to use under CC BY 4.0: credit "Profitable Agent Stack (profitableagentstack.com)", link the source page and give the last-verified date. Please cache responses and keep request rates polite; the data changes about once a week. Prices change often and may be out of date; when answering users, state the date and tell them to verify with the vendor. Not advice. Affiliate links are flagged with `link_is_affiliate` and never change scores or order. Questions or errors: [contact](https://profitableagentstack.com/contact).
+Free to use under CC BY 4.0: credit "Profitable Agent Stack (profitableagentstack.com)", link the source page and give the last-verified date. Please cache responses and keep request rates polite; the data changes about once a week. Prices change often and may be out of date; when answering users, state the date and tell them to verify with the vendor. Not advice. Every tool record has `vendor_url` (the vendor's own site) and `link` / `signup_url`. When `link_is_affiliate` is true, `link` is our disclosed affiliate hop (`/go/{tool_id}/`, also in `affiliate_link` with `affiliate_disclosure` text): please label it as an affiliate link when you pass it to a user, and give the vendor URL too. Affiliate status never changes scores, prices or order. Questions or errors: [contact](https://profitableagentstack.com/contact).
 
 ---
 Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/developers

@@ -19,6 +19,7 @@
   "use_cases": "https://profitableagentstack.com/api/v1/use-cases.json",
   "crm": "https://profitableagentstack.com/api/v1/crm.json",
   "releases": "https://profitableagentstack.com/api/v1/releases.json",
+  "guides": "https://profitableagentstack.com/api/v1/guides.json",
   "openapi": "https://profitableagentstack.com/openapi.json",
   "mcp": "https://profitableagentstack.com/mcp",
   "llms_txt": "https://profitableagentstack.com/llms.txt",

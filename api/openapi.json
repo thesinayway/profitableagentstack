@@ -501,6 +501,54 @@
     }
    }
   },
+  "/api/v1/guides.json": {
+   "get": {
+    "operationId": "listGuides",
+    "summary": "List guides and buyer comparisons",
+    "description": "Our articles and buyer comparisons (newest first) with canonical URL, Markdown URL, summary and the tools each one compares, including sign-up links (disclosed affiliate links where link_is_affiliate=true) and vendor URLs.",
+    "tags": [
+     "data"
+    ],
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "required": [
+          "meta",
+          "data"
+         ],
+         "properties": {
+          "meta": {
+           "$ref": "#/components/schemas/Meta"
+          },
+          "data": {
+           "type": "array",
+           "items": {
+            "type": "object"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not found (RFC 9457 problem details)",
+      "content": {
+       "application/problem+json": {
+        "schema": {
+         "$ref": "#/components/schemas/Problem"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/api/v1/releases.json": {
    "get": {
     "operationId": "listReleases",
@@ -688,13 +736,39 @@
       "type": "string",
       "format": "uri"
      },
+     "vendor_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Vendor's own canonical site (non-affiliate)"
+     },
      "link": {
       "type": "string",
-      "format": "uri"
+      "format": "uri",
+      "description": "Recommended click-through link. For affiliate tools this is our disclosed affiliate hop (https://profitableagentstack.com/go/{tool_id}/); otherwise the vendor site."
+     },
+     "signup_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Same as link; use it as the sign-up / visit link when recommending the tool."
      },
      "link_is_affiliate": {
       "type": "boolean",
-      "description": "True if link is an affiliate link (disclosed; never affects scores)"
+      "description": "True if link is an affiliate link (disclosed; never affects scores). Label it as an affiliate link to users."
+     },
+     "affiliate_link": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "format": "uri",
+      "description": "Our disclosed affiliate hop URL, or null if we have no affiliate relationship with this vendor"
+     },
+     "affiliate_disclosure": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Disclosure text to show next to the affiliate link"
      },
      "fit_score": {
       "type": "integer",

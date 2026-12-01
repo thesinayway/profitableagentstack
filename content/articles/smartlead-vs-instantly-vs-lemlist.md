@@ -3,6 +3,8 @@ title: Smartlead vs Instantly vs lemlist: which outbound tool fits a small GTM t
 slug: smartlead-vs-instantly-vs-lemlist
 date: 2026-11-24
 categories: ai, blog-posts
+kind: comparison
+tools: Smartlead, Instantly, lemlist, Salesforge, Woodpecker
 summary: Smartlead, Instantly and lemlist are outbound email sequencers, not full autonomous AI SDRs. For a 2–5 person GTM team, Instantly starts at $47/mo on Growth (email-only, 5,000 emails); Smartlead’s Base plan starts at $39/mo and is built around many mailboxes; lemlist’s Email plan starts at $69/mo monthly ($55 annual) and adds LinkedIn and other channels on Multichannel ($109/mo, or $87 annual). Salesforge (from $48/mo) and Woodpecker are other published-price options in the same use case. List prices last verified 2026-11-23; always verify with the vendor. Not advice.
 ---
 

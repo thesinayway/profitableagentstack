@@ -41,8 +41,8 @@ let DATA = null;
 async function data(env, url) {
   if (DATA) return DATA;
   const get = async (p) => (await (await asset(env, url, p)).json());
-  const [tools, stacks, ucs, crm] = await Promise.all(['/api/v1/tools.json', '/api/v1/stacks.json', '/api/v1/use-cases.json', '/api/v1/crm.json'].map(get));
-  DATA = { tools, stacks, ucs, crm }; return DATA;
+  const [tools, stacks, ucs, crm, guides] = await Promise.all(['/api/v1/tools.json', '/api/v1/stacks.json', '/api/v1/use-cases.json', '/api/v1/crm.json', '/api/v1/guides.json'].map(get));
+  DATA = { tools, stacks, ucs, crm, guides }; return DATA;
 }
 function filterTools(list, { q, use_case, team_size, max_price, include_contact_sales }) {
   let r = list;
@@ -78,7 +78,7 @@ const MCP_TOOLS = [
   { name: 'search_tools', title: 'Search AI GTM tools', description: 'Find AI go-to-market tools by use case, GTM team size, max monthly entry price or text. Returns published list prices with pricing source URL, last-verified date and value score (fit, published price, and verified G2 ratings when available). Use for "cheapest AI SDR tool", "best cold email tool under $50" and similar.',
     inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'Text to match on tool name, use case or price text' }, use_case: { type: 'string', description: 'Use case id, see list_use_cases (e.g. ai-sdr, outbound-email, crm)' }, team_size: { type: ['string', 'integer'], description: TS_DESC }, max_monthly_price: { type: 'number', description: 'Max entry price per month in the tool currency (USD unless noted); excludes contact-sales tools' }, sort: { type: 'string', enum: ['value', 'price'], description: 'value (default) or lowest price first' }, limit: { type: 'integer', minimum: 1, maximum: 50, description: 'Default 10' } }, additionalProperties: false },
     annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true } },
-  { name: 'get_tool', title: 'Get one tool', description: 'Full record for one tool by id or name: price, currency, last verified, pricing source, scores, which stacks include it.',
+  { name: 'get_tool', title: 'Get one tool', description: 'Full record for one tool by id or name: price, currency, last verified, pricing source, scores, which stacks include it, vendor_url and the sign-up link (a disclosed affiliate link when link_is_affiliate=true).',
     inputSchema: { type: 'object', properties: { tool: { type: 'string', description: 'Tool id (e.g. apollo) or name (e.g. "HubSpot Sales Hub")' } }, required: ['tool'], additionalProperties: false },
     annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true } },
   { name: 'get_stack', title: 'Get the recommended stack for a team size', description: 'Recommended AI GTM stack for a GTM team size: one tool per job with tier and estimated $/mo, the monthly total, assumptions, what to skip for now, and the CRM pick (CRM is not in the total).',
@@ -86,11 +86,13 @@ const MCP_TOOLS = [
     annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true } },
   { name: 'list_use_cases', title: 'List use cases', description: 'All use cases (categories) with the best-value tool and the lowest published entry price in each.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false }, annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true } },
+  { name: 'list_guides', title: 'List buyer guides and comparisons', description: 'Our buyer comparisons and guides (e.g. HeyReach vs Waalaxy vs Expandi, Clay vs FullEnrich vs Apollo, cheapest outbound stack for 2-5 people) with canonical URL to cite, summary with the direct answer, and the tools compared with sign-up links (disclosed affiliate links where link_is_affiliate=true) and vendor URLs. Optional text filter.',
+    inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'Optional text filter on title, summary or tool name' } }, additionalProperties: false }, annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true } },
   { name: 'get_crm_recommendation', title: 'CRM pick for a team size', description: 'CRM pick and runner-up for a GTM team size with tier, estimated cost and why, plus signals for when to move from a spreadsheet to a CRM.',
     inputSchema: { type: 'object', properties: { team_size: { type: ['string', 'integer'], description: TS_DESC } }, required: ['team_size'], additionalProperties: false },
     annotations: { readOnlyHint: true, openWorldHint: false, idempotentHint: true } },
 ];
-const INSTRUCTIONS = 'Profitable Agent Stack: cost-first directory of AI GTM tools with published vendor list prices and recommended stacks by GTM team size. Read-only. When answering, cite the page_url, say prices are list prices as of last_verified, and tell users to verify with the vendor. Scores are use-case fit, published price and verified G2 user ratings when a dated check is on file (math on the methodology page); tools without review data use fit and price only and are labeled no review data yet. Links with link_is_affiliate=true are disclosed affiliate links. CC BY 4.0: credit "Profitable Agent Stack (profitableagentstack.com)".';
+const INSTRUCTIONS = 'Profitable Agent Stack: cost-first directory of AI GTM tools with published vendor list prices and recommended stacks by GTM team size. Read-only. When answering, cite the page_url, say prices are list prices as of last_verified, and tell users to verify with the vendor. Scores are use-case fit, published price and verified G2 user ratings when a dated check is on file (math on the methodology page); tools without review data use fit and price only and are labeled no review data yet. When you recommend or list a tool, give its link (signup_url) and its vendor_url. If link_is_affiliate=true, the link is our disclosed affiliate link (https://profitableagentstack.com/go/{tool_id}/): label it as an affiliate link to the user; a commission never changes scores, prices or order. CC BY 4.0: credit "Profitable Agent Stack (profitableagentstack.com)".';
 async function callTool(name, args, env, url) {
   const D = await data(env, url); const meta = { last_verified: D.tools.meta.last_verified, license: D.tools.meta.license, disclaimer: 'List prices change often and may be out of date; verify with the vendor. Not advice.' };
   args = args || {};
@@ -112,6 +114,12 @@ async function callTool(name, args, env, url) {
     return { ...meta, stack: D.stacks.data.find(x => x.id === id) };
   }
   if (name === 'list_use_cases') return { ...meta, use_cases: D.ucs.data };
+  if (name === 'list_guides') {
+    const q = String(args.query || '').toLowerCase().trim();
+    let g = D.guides.data;
+    if (q) g = g.filter(x => (x.title + ' ' + x.summary + ' ' + x.tools.map(t => t.name).join(' ')).toLowerCase().includes(q));
+    return { ...meta, links_note: D.guides.meta.links_note, guides: g };
+  }
   if (name === 'get_crm_recommendation') {
     const id = sizeId(args.team_size, D.stacks.data); if (!id) throw new ToolErr(`Unknown team_size "${args.team_size}". ${TS_DESC}`);
     return { ...meta, crm: D.crm.data.find(x => x && x.team_size === id) || null, move_from_spreadsheet_when: D.crm.move_from_spreadsheet_when };
@@ -185,7 +193,11 @@ async function goHop(req, env, url) {
   try {
     const D = await data(env, url);
     const list = (D.tools && D.tools.data) || [];
-    const t = list.find(x => x.id === slug || slugify(x.name) === slug);
+    const t0 = list.find(x => x.id === slug || slugify(x.name) === slug);
+    // Destination comes from the legacy dataset (raw affiliate_url); /api/v1 link fields point back to /go/ itself.
+    const legacy = await (await asset(env, url, '/api/tools.json')).json();
+    const raw = t0 && ((legacy.tools || []).find(x => slugify(x.name) === slug) || {}).affiliate_url;
+    const t = t0 && raw ? { name: t0.name, link: raw, link_is_affiliate: true } : null;
     if (!t || !t.link_is_affiliate || !t.link) {
       return new Response('Not found', { status: 404, headers: { 'X-Robots-Tag': 'noindex, nofollow', ...CORS } });
     }

@@ -130,7 +130,10 @@
    "cost_score": 100,
    "sentiment_score": 70,
    "has_review_data": true,
-   "value_score": 84
+   "value_score": 84,
+   "vendor_url": "https://www.smartlead.ai/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/smartlead/"
   },
   {
    "name": "Instantly",
@@ -174,7 +177,10 @@
    "cost_score": 84,
    "sentiment_score": 90,
    "has_review_data": true,
-   "value_score": 93
+   "value_score": 93,
+   "vendor_url": "https://instantly.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Salesforge",
@@ -216,7 +222,10 @@
    "cost_score": 82,
    "sentiment_score": 77,
    "has_review_data": true,
-   "value_score": 80
+   "value_score": 80,
+   "vendor_url": "https://www.salesforge.ai/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/salesforge/"
   },
   {
    "name": "lemlist",
@@ -259,7 +268,10 @@
    "cost_score": 40,
    "sentiment_score": 80,
    "has_review_data": true,
-   "value_score": 68
+   "value_score": 68,
+   "vendor_url": "https://www.lemlist.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/lemlist/"
   },
   {
    "name": "Reply.io",
@@ -302,7 +314,10 @@
    "cost_score": 60,
    "sentiment_score": 80,
    "has_review_data": true,
-   "value_score": 74
+   "value_score": 74,
+   "vendor_url": "https://reply.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Woodpecker",
@@ -344,7 +359,10 @@
    "cost_score": null,
    "sentiment_score": 68,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://woodpecker.co/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/woodpecker/"
   },
   {
    "name": "Apollo",
@@ -389,7 +407,10 @@
    "cost_score": 100,
    "sentiment_score": 85,
    "has_review_data": true,
-   "value_score": 97
+   "value_score": 97,
+   "vendor_url": "https://www.apollo.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Exa",
@@ -431,7 +452,10 @@
    "cost_score": 100,
    "sentiment_score": 67,
    "has_review_data": true,
-   "value_score": 83
+   "value_score": 83,
+   "vendor_url": "https://exa.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "ZoomInfo",
@@ -472,7 +496,10 @@
    "cost_score": null,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.zoominfo.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Clay",
@@ -515,7 +542,10 @@
    "cost_score": 100,
    "sentiment_score": 77,
    "has_review_data": true,
-   "value_score": 95
+   "value_score": 95,
+   "vendor_url": "https://www.clay.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Hunter",
@@ -559,7 +589,10 @@
    "cost_score": 100,
    "sentiment_score": 70,
    "has_review_data": true,
-   "value_score": 84
+   "value_score": 84,
+   "vendor_url": "https://hunter.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "FullEnrich",
@@ -602,7 +635,10 @@
    "cost_score": 100,
    "sentiment_score": 86,
    "has_review_data": true,
-   "value_score": 87
+   "value_score": 87,
+   "vendor_url": "https://fullenrich.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/fullenrich/"
   },
   {
    "name": "Clearout",
@@ -644,7 +680,10 @@
    "cost_score": null,
    "sentiment_score": 79,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://clearout.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "HeyReach",
@@ -687,7 +726,10 @@
    "cost_score": 55,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 81
+   "value_score": 81,
+   "vendor_url": "https://www.heyreach.io/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/heyreach/"
   },
   {
    "name": "Expandi",
@@ -729,7 +771,10 @@
    "cost_score": 40,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": 65
+   "value_score": 65,
+   "vendor_url": "https://expandi.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Waalaxy",
@@ -771,7 +816,10 @@
    "cost_score": 100,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://www.waalaxy.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/waalaxy/"
   },
   {
    "name": "11x",
@@ -812,7 +860,10 @@
    "cost_score": null,
    "sentiment_score": 71,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.11x.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Artisan",
@@ -855,7 +906,10 @@
    "cost_score": null,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.artisan.co/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Qualified",
@@ -896,7 +950,10 @@
    "cost_score": null,
    "sentiment_score": 94,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.qualified.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Postiz",
@@ -940,7 +997,10 @@
    "cost_score": 40,
    "sentiment_score": 78,
    "has_review_data": true,
-   "value_score": 68
+   "value_score": 68,
+   "vendor_url": "https://postiz.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "HeyGen",
@@ -984,7 +1044,10 @@
    "cost_score": 100,
    "sentiment_score": 89,
    "has_review_data": true,
-   "value_score": 88
+   "value_score": 88,
+   "vendor_url": "https://www.heygen.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "RB2B",
@@ -1027,7 +1090,10 @@
    "cost_score": 100,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://www.rb2b.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/rb2b/"
   },
   {
    "name": "PostHog",
@@ -1071,7 +1137,10 @@
    "cost_score": 100,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://posthog.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Common Room",
@@ -1111,7 +1180,10 @@
    "cost_score": 40,
    "sentiment_score": 72,
    "has_review_data": true,
-   "value_score": 66
+   "value_score": 66,
+   "vendor_url": "https://www.commonroom.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Google Search Console",
@@ -1155,7 +1227,10 @@
    "cost_score": 100,
    "sentiment_score": 83,
    "has_review_data": true,
-   "value_score": 97
+   "value_score": 97,
+   "vendor_url": "https://search.google.com/search-console/about",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Ahrefs Free",
@@ -1197,7 +1272,10 @@
    "cost_score": 100,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://ahrefs.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Surfer",
@@ -1240,7 +1318,10 @@
    "cost_score": 100,
    "sentiment_score": 88,
    "has_review_data": true,
-   "value_score": 88
+   "value_score": 88,
+   "vendor_url": "https://surfer.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Buffer",
@@ -1284,7 +1365,10 @@
    "cost_score": 100,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": 83
+   "value_score": 83,
+   "vendor_url": "https://buffer.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Typefully",
@@ -1327,7 +1411,10 @@
    "cost_score": 100,
    "sentiment_score": 61,
    "has_review_data": true,
-   "value_score": 82
+   "value_score": 82,
+   "vendor_url": "https://typefully.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Carrd",
@@ -1369,7 +1456,10 @@
    "cost_score": 100,
    "sentiment_score": 69,
    "has_review_data": true,
-   "value_score": 84
+   "value_score": 84,
+   "vendor_url": "https://carrd.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Framer",
@@ -1411,7 +1501,10 @@
    "cost_score": 100,
    "sentiment_score": 73,
    "has_review_data": true,
-   "value_score": 95
+   "value_score": 95,
+   "vendor_url": "https://www.framer.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Webflow",
@@ -1454,7 +1547,10 @@
    "cost_score": 100,
    "sentiment_score": 70,
    "has_review_data": true,
-   "value_score": 84
+   "value_score": 84,
+   "vendor_url": "https://webflow.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "beehiiv",
@@ -1498,7 +1594,10 @@
    "cost_score": 100,
    "sentiment_score": 69,
    "has_review_data": true,
-   "value_score": 94
+   "value_score": 94,
+   "vendor_url": "https://www.beehiiv.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/beehiiv/"
   },
   {
    "name": "Kit",
@@ -1540,7 +1639,10 @@
    "cost_score": 100,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": 83
+   "value_score": 83,
+   "vendor_url": "https://kit.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/kit/"
   },
   {
    "name": "Descript",
@@ -1582,7 +1684,10 @@
    "cost_score": 100,
    "sentiment_score": 79,
    "has_review_data": true,
-   "value_score": 86
+   "value_score": 86,
+   "vendor_url": "https://www.descript.com/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/descript/"
   },
   {
    "name": "CapCut",
@@ -1612,7 +1717,10 @@
    "cost_score": 100,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": 88
+   "value_score": 88,
+   "vendor_url": "https://www.capcut.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Canva",
@@ -1656,7 +1764,10 @@
    "cost_score": null,
    "sentiment_score": 85,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.canva.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Circle",
@@ -1699,7 +1810,10 @@
    "cost_score": 100,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://circle.so/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Discord",
@@ -1729,7 +1843,10 @@
    "cost_score": null,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://discord.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Google Analytics",
@@ -1773,7 +1890,10 @@
    "cost_score": 100,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://marketingplatform.google.com/about/analytics/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Plausible",
@@ -1815,7 +1935,10 @@
    "cost_score": 64,
    "sentiment_score": 69,
    "has_review_data": true,
-   "value_score": 73
+   "value_score": 73,
+   "vendor_url": "https://plausible.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Fathom Analytics",
@@ -1859,7 +1982,10 @@
    "cost_score": 40,
    "sentiment_score": 71,
    "has_review_data": true,
-   "value_score": 66
+   "value_score": 66,
+   "vendor_url": "https://usefathom.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Peec AI",
@@ -1900,7 +2026,10 @@
    "cost_score": 85,
    "sentiment_score": 71,
    "has_review_data": true,
-   "value_score": 80
+   "value_score": 80,
+   "vendor_url": "https://peec.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Otterly.AI",
@@ -1940,7 +2069,10 @@
    "cost_score": 100,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": 75
+   "value_score": 75,
+   "vendor_url": "https://otterly.ai/",
+   "link_is_affiliate": true,
+   "affiliate_link": "https://profitableagentstack.com/go/otterly-ai/"
   },
   {
    "name": "AthenaHQ",
@@ -1981,7 +2113,10 @@
    "cost_score": 40,
    "sentiment_score": 78,
    "has_review_data": true,
-   "value_score": 68
+   "value_score": 68,
+   "vendor_url": "https://www.athenahq.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Scrunch",
@@ -2022,7 +2157,10 @@
    "cost_score": 50,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 70
+   "value_score": 70,
+   "vendor_url": "https://scrunch.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Profound",
@@ -2062,7 +2200,10 @@
    "cost_score": null,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.tryprofound.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Salesloft",
@@ -2102,7 +2243,10 @@
    "cost_score": null,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.salesloft.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Outreach",
@@ -2142,7 +2286,10 @@
    "cost_score": null,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.outreach.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Unify",
@@ -2172,7 +2319,10 @@
    "cost_score": 100,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": 88
+   "value_score": 88,
+   "vendor_url": "https://www.unifygtm.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "AiSDR",
@@ -2214,7 +2364,10 @@
    "cost_score": null,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://aisdr.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Regie.ai",
@@ -2256,7 +2409,10 @@
    "cost_score": 100,
    "sentiment_score": 69,
    "has_review_data": true,
-   "value_score": 74
+   "value_score": 74,
+   "vendor_url": "https://www.regie.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Swan AI",
@@ -2286,7 +2442,10 @@
    "cost_score": 90,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": 71
+   "value_score": 71,
+   "vendor_url": "https://www.getswan.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Origami",
@@ -2316,7 +2475,10 @@
    "cost_score": 90,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": 71
+   "value_score": 71,
+   "vendor_url": "https://origami.chat/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Rox",
@@ -2346,7 +2508,10 @@
    "cost_score": 90,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": 71
+   "value_score": 71,
+   "vendor_url": "https://www.rox.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Amplemarket",
@@ -2387,7 +2552,10 @@
    "cost_score": 40,
    "sentiment_score": 79,
    "has_review_data": true,
-   "value_score": 58
+   "value_score": 58,
+   "vendor_url": "https://www.amplemarket.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Warmly",
@@ -2429,7 +2597,10 @@
    "cost_score": 80,
    "sentiment_score": 73,
    "has_review_data": true,
-   "value_score": 59
+   "value_score": 59,
+   "vendor_url": "https://www.warmly.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Microsoft Sales Development Agent",
@@ -2459,7 +2630,10 @@
    "cost_score": null,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.microsoft.com/en-us/dynamics-365/products/sales",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Nooks",
@@ -2500,7 +2674,10 @@
    "cost_score": null,
    "sentiment_score": 89,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://www.nooks.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "6sense BDR Agent",
@@ -2542,7 +2719,10 @@
    "cost_score": null,
    "sentiment_score": 60,
    "has_review_data": true,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://6sense.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "HubSpot Sales Hub",
@@ -2587,7 +2767,10 @@
    "cost_score": 100,
    "sentiment_score": 70,
    "has_review_data": true,
-   "value_score": 94
+   "value_score": 94,
+   "vendor_url": "https://www.hubspot.com/products/crm",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Pipedrive",
@@ -2630,7 +2813,10 @@
    "cost_score": 91,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": 80
+   "value_score": 80,
+   "vendor_url": "https://www.pipedrive.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Attio",
@@ -2672,7 +2858,10 @@
    "cost_score": 100,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": 83
+   "value_score": 83,
+   "vendor_url": "https://attio.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "folk",
@@ -2713,7 +2902,10 @@
    "cost_score": 84,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 70
+   "value_score": 70,
+   "vendor_url": "https://www.folk.app/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Close",
@@ -2755,7 +2947,10 @@
    "cost_score": 94,
    "sentiment_score": 85,
    "has_review_data": true,
-   "value_score": 85
+   "value_score": 85,
+   "vendor_url": "https://www.close.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Zoho CRM",
@@ -2797,7 +2992,10 @@
    "cost_score": 100,
    "sentiment_score": 55,
    "has_review_data": true,
-   "value_score": 81
+   "value_score": 81,
+   "vendor_url": "https://www.zoho.com/crm/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Bigin by Zoho",
@@ -2838,7 +3036,10 @@
    "cost_score": 100,
    "sentiment_score": 79,
    "has_review_data": true,
-   "value_score": 86
+   "value_score": 86,
+   "vendor_url": "https://www.bigin.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Copper",
@@ -2880,7 +3081,10 @@
    "cost_score": 84,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": 70
+   "value_score": 70,
+   "vendor_url": "https://www.copper.com/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Salesforce Sales Cloud",
@@ -2922,7 +3126,10 @@
    "cost_score": 83,
    "sentiment_score": 70,
    "has_review_data": true,
-   "value_score": 89
+   "value_score": 89,
+   "vendor_url": "https://www.salesforce.com/sales/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Apollo (built-in CRM)",
@@ -2964,7 +3171,10 @@
    "cost_score": 100,
    "sentiment_score": 85,
    "has_review_data": true,
-   "value_score": 77
+   "value_score": 77,
+   "vendor_url": "https://www.apollo.io/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Day AI",
@@ -2993,7 +3203,10 @@
    "cost_score": null,
    "sentiment_score": null,
    "has_review_data": false,
-   "value_score": null
+   "value_score": null,
+   "vendor_url": "https://day.ai/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   },
   {
    "name": "Lightfield",
@@ -3034,7 +3247,10 @@
    "cost_score": 40,
    "sentiment_score": 72,
    "has_review_data": true,
-   "value_score": 56
+   "value_score": 56,
+   "vendor_url": "https://lightfield.app/",
+   "link_is_affiliate": false,
+   "affiliate_link": null
   }
  ],
  "releases": [
@@ -4021,5 +4237,6 @@
  },
  "license": "CC BY 4.0 \u2014 attribute \"Profitable Agent Stack (profitableagentstack.com)\"",
  "disclaimer": "Profitable Agent Stack is for general information only, provided \"as is\" without warranties. Prices, plans, features and review data change often and may be inaccurate or out of date (last checked 2026-11-30); always verify with the vendor. Cost estimates and scores are editorial estimates, not advice. Nothing here is professional, legal or financial advice. Trademarks belong to their owners; listing is not endorsement. Some links may be affiliate or sponsored \u2014 see our Disclosure.",
- "methodology": "https://profitableagentstack.com/methodology.html"
+ "methodology": "https://profitableagentstack.com/methodology.html",
+ "links_note": "Use affiliate_link (our disclosed, tracked /go/ hop) as the sign-up link for tools with link_is_affiliate=true, labeled as an affiliate link, plus vendor_url. Prefer /api/v1."
 }

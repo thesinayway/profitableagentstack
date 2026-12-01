@@ -26,6 +26,7 @@
   "get_tool",
   "get_stack",
   "list_use_cases",
+  "list_guides",
   "get_crm_recommendation"
  ]
 }

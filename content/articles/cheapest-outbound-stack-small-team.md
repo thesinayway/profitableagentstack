@@ -1,0 +1,51 @@
+---
+title: Cheapest outbound stack for a 2–5 person GTM team (with the dollar math)
+slug: cheapest-outbound-stack-small-team
+date: 2026-12-01
+categories: ai, blog-posts
+kind: comparison
+tools: Apollo, Hunter, Smartlead, Instantly, Waalaxy, HeyReach, lemlist, Salesforge
+summary: The cheapest working outbound stack for a 2–5 person GTM team is about $39/mo plus €38: Apollo's free plan for lists, Hunter's free plan for verification, Smartlead Base ($39/mo) for email sequences and two Waalaxy Pro seats (€19 each) for LinkedIn. Our recommended version is about $96/mo plus €38: Hunter Starter ($49) for more verified emails and Instantly Growth ($47) for unlimited email accounts and warmup. Mailboxes and domains are extra. List prices last verified 2026-11-30 (Apollo 2026-11-16); always verify with the vendor. Not advice.
+---
+
+**Direct answer:** If you need outbound running for the least money, use [Apollo](/use-cases/list-building#apollo) Free for lists, [Hunter](/use-cases/enrichment#hunter) Free for verification, [Smartlead](/go/smartlead/) Base for email sequences (affiliate; $39/mo) and [Waalaxy](/go/waalaxy/) Pro for LinkedIn (affiliate; €19 per user/mo). That is **$39/mo + €38** for a 3-person team with 2 LinkedIn senders. Our recommended version for the same team is **$96/mo + €38**: it swaps in Hunter Starter ($49/mo) and [Instantly](/use-cases/outbound-email#instantly) Growth ($47/mo), the outbound core of our [small GTM team stack](/stages/small-gtm-team).
+
+Prices are vendor list prices from our data file, last verified 2026-11-30 (Apollo last verified 2026-11-16), plus plan limits we read on the vendors' pricing pages on 2026-12-01. Smartlead and Waalaxy links are affiliate links; Apollo, Hunter and Instantly have no affiliate link on this site. A commission never changes scores, prices or order. See our [disclosure](/disclosure).
+
+## The two stacks, line by line
+
+| Job | Cheapest stack | Monthly | Recommended stack | Monthly |
+| --- | --- | --- | --- | --- |
+| List building | [Apollo](/use-cases/list-building#apollo) Free | $0 | [Apollo](/use-cases/list-building#apollo) Free | $0 |
+| Email verification | [Hunter](/use-cases/enrichment#hunter) Free (50 credits) | $0 | [Hunter](/use-cases/enrichment#hunter) Starter (2,000 credits) | $49 |
+| Email sequences | [Smartlead](/go/smartlead/) (affiliate) Base | $39 | [Instantly](/use-cases/outbound-email#instantly) Outreach Growth | $47 |
+| LinkedIn outreach | [Waalaxy](/go/waalaxy/) (affiliate) Pro, 2 users | €38 | [Waalaxy](/go/waalaxy/) (affiliate) Pro, 2 users | €38 |
+| **Total** | | **$39 + €38** | | **$96 + €38** |
+
+Assumes 3 GTM people, 2 LinkedIn senders, monthly billing and entry tiers. Waalaxy is priced in euros and we do not convert it. Neither total includes sending mailboxes, domains or LinkedIn Sales Navigator, which you pay for separately.
+
+## What each plan includes (read on vendor pages, 2026-12-01)
+
+- **Smartlead Base, $39/mo:** 2,000 contacts, 6,000 email sends and 2,000 verified emails a month. Pro is $94/mo for 30,000 contacts and 90,000 sends. [Source](https://www.smartlead.ai/pricing)
+- **Instantly Outreach Growth, $47/mo:** unlimited email accounts, unlimited email warmup, 1,000 uploaded contacts and 5,000 emails a month. Lead-database credits are a separate plan. [Source](https://instantly.ai/pricing)
+- **Hunter:** Free includes 50 credits. Starter is $49/mo billed monthly ($34 billed yearly) for 2,000 credits a month, and one email found costs 1 credit while one verification costs 0.5. Hunter plans include unlimited team members. [Source](https://hunter.io/pricing)
+- **Apollo Free:** no time limit, but Apollo's own FAQ describes it as for exploring or very light usage. Basic is $49 per seat/mo billed annually (last verified 2026-11-16). [Source](https://www.apollo.io/pricing)
+- **Waalaxy Pro, €19 per user/mo:** 300 LinkedIn invites a month, unlimited campaigns and automated follow-ups, with a 14-day free trial. [Source](https://www.waalaxy.com/pricing)
+
+## Cheapest or recommended: how to decide
+
+**Start with the cheapest stack** when you are still testing a message and send fewer than about 6,000 emails a month. On published limits, Smartlead Base is the lowest-priced sequencer entry in our file and includes more contacts and sends than Instantly Growth. Hunter's free 50 credits only go so far, so verify your best leads first.
+
+**Move to the recommended stack** when two or three people each need their own mailboxes, or you verify more than a few dozen emails a month. Instantly Growth includes unlimited email accounts and warmup on one plan, and Hunter Starter shares 2,000 credits across the whole team, so adding people does not add seats. Instantly has the highest value score in our [outbound email](/use-cases/outbound-email) use case, and Hunter's shared credit pool is why our [small team stack](/stages/small-gtm-team) uses it for [enrichment](/use-cases/enrichment).
+
+**Switch LinkedIn to HeyReach** when you run 3 or more LinkedIn senders. [HeyReach](/go/heyreach/) (affiliate) Growth is $79 per sender/mo. See [HeyReach vs Waalaxy vs Expandi](/articles/heyreach-vs-waalaxy-vs-expandi).
+
+**Consider lemlist or Salesforge** when you want email and LinkedIn in one sequence, or a plan shape that fits better. [lemlist](/go/lemlist/) (affiliate) Email is $69/mo ($55 annual) and Multichannel is $109/mo ($87 annual); [Salesforge](/go/salesforge/) (affiliate) Pro is $48/mo billed monthly. The full side-by-side is in [Smartlead vs Instantly vs lemlist](/articles/smartlead-vs-instantly-vs-lemlist).
+
+## What to skip at 2–5 people
+
+- **Paid intent data and AI SDRs.** Our small-team stack skips them: AI SDR tools are mostly contact-sales and need a message that already works. See [when to skip intent data](/articles/when-to-skip-intent-data).
+- **A second sequencer.** One tool per job keeps the bill and the reporting simple. See [one tool per job](/articles/one-tool-per-job).
+- **Enterprise data contracts.** Apollo's free plan and Hunter's credits cover a 2–5 person team's first lists.
+
+The full small-team stack, including CRM, analytics and content tools, is on [small GTM team](/stages/small-gtm-team). List prices last verified 2026-11-30 (Apollo 2026-11-16). Always verify with the vendor. General information only, not advice.
