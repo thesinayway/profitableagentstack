@@ -316,10 +316,11 @@ open('llms-full.txt','w').write(full)
 # ---- discovery + headers + routes
 os.makedirs('.well-known/mcp',exist_ok=True)
 W('.well-known/mcp/server-card.json',{"$schema":"https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json","version":"1.0","protocolVersion":"2025-06-18","serverInfo":{"name":"profitable-agent-stack","title":"Profitable Agent Stack","version":API_VERSION},
- "description":"Read-only AI GTM tool prices, recommended stacks by GTM team size and CRM picks.","documentationUrl":SITE+'/developers#mcp',"transport":{"type":"streamable-http","endpoint":"/mcp"},"capabilities":{"tools":{"listChanged":False}},"authentication":{"required":False},
+ "description":"Read-only AI GTM tool prices, buyer comparisons, recommended stacks by GTM team size and CRM picks. Tool records include vendor URLs and disclosed affiliate sign-up links.","documentationUrl":SITE+'/developers#mcp',"transport":{"type":"streamable-http","endpoint":"/mcp"},"capabilities":{"tools":{"listChanged":False}},"authentication":{"required":False},
  "tools":["search_tools","get_tool","get_stack","list_use_cases","list_guides","get_crm_recommendation"]})
 json.dump({"linkset":[{"anchor":APIB+'/',"service-desc":[{"href":SITE+'/openapi.json',"type":"application/vnd.oai.openapi+json"}],"service-doc":[{"href":SITE+'/developers',"type":"text/html"}],"service-meta":[{"href":APIB+'/index.json',"type":"application/json"}]},
  {"anchor":SITE+'/mcp',"service-doc":[{"href":SITE+'/developers#mcp',"type":"text/html"}],"service-meta":[{"href":SITE+'/.well-known/mcp/server-card.json',"type":"application/json"}]}]},open('.well-known/api-catalog','w'),indent=1)
+open('.well-known/mcp-registry-auth','w').write('v=MCPv1; k=ed25519; p=LHXC7yr2tvqdotsEJXBtbnDU1cfyd4WhyebamwTr5Jw=\n')  # public key for the official MCP Registry (HTTP domain auth); private key stays off-repo
 open('.well-known/security.txt','w').write(f'Contact: mailto:limoraiassistant@thesinayway.com\nExpires: 2027-11-16T00:00:00.000Z\nPreferred-Languages: en\nCanonical: {SITE}/.well-known/security.txt\nPolicy: {SITE}/corrections\n')
 open('_headers','w').write('''/api/*
   Access-Control-Allow-Origin: *
@@ -329,6 +330,8 @@ open('_headers','w').write('''/api/*
 /.well-known/api-catalog
   Content-Type: application/linkset+json
   Access-Control-Allow-Origin: *
+/.well-known/mcp-registry-auth
+  Content-Type: text/plain; charset=utf-8
 /.well-known/*
   Access-Control-Allow-Origin: *
 /llms.txt

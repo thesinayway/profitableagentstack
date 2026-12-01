@@ -7,7 +7,7 @@
   "title": "Profitable Agent Stack",
   "version": "1.0.0"
  },
- "description": "Read-only AI GTM tool prices, recommended stacks by GTM team size and CRM picks.",
+ "description": "Read-only AI GTM tool prices, buyer comparisons, recommended stacks by GTM team size and CRM picks. Tool records include vendor URLs and disclosed affiliate sign-up links.",
  "documentationUrl": "https://profitableagentstack.com/developers#mcp",
  "transport": {
   "type": "streamable-http",

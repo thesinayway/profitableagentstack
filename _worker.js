@@ -202,7 +202,7 @@ async function goHop(req, env, url) {
       return new Response('Not found', { status: 404, headers: { 'X-Robots-Tag': 'noindex, nofollow', ...CORS } });
     }
     const dest = t.link, name = t.name;
-    const body = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opening ${name}</title><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="1;url=${dest}"></head><body><p>Opening <a href="${dest}" rel="sponsored nofollow noopener">${name}</a>.</p><script>setTimeout(function(){location.replace(${JSON.stringify(dest)})},400);</script></body></html>`;
+    const body = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opening ${name}</title><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="3;url=${dest}"></head><body><p>Opening <a href="${dest}" rel="sponsored nofollow noopener">${name}</a> (affiliate link).</p><script>(function(){var d=${JSON.stringify(dest)},done=0;function go(){if(!done){done=1;location.replace(d)}}addEventListener("load",function(){setTimeout(go,300)});setTimeout(go,2000)})();</script></body></html>`;
     return new Response(body, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'public, max-age=3600', ...CORS } });
   } catch (e) {
     return new Response('Not found', { status: 404, headers: { 'X-Robots-Tag': 'noindex, nofollow', ...CORS } });

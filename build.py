@@ -217,7 +217,7 @@ def write_go_pages():
   for t in D['tools']:
     if not t.get('affiliate_url'): continue
     sid=_slug(t['name']); dest,_=tool_dest(t,'go'); dest_e=e(dest)
-    html_doc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opening '+e(t['name'])+'</title><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="1;url='+dest_e+'"></head><body><p>Opening <a href="'+dest_e+'" rel="sponsored nofollow noopener">'+e(t['name'])+'</a>.</p><script>setTimeout(function(){location.replace('+_json.dumps(dest)+')},400);</script></body></html>'
+    html_doc='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opening '+e(t['name'])+'</title><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="3;url='+dest_e+'"></head><body><p>Opening <a href="'+dest_e+'" rel="sponsored nofollow noopener">'+e(t['name'])+'</a> (affiliate link).</p><script>(function(){var d='+_json.dumps(dest)+',done=0;function go(){if(!done){done=1;location.replace(d)}}addEventListener("load",function(){setTimeout(go,300)});setTimeout(go,2000)})();</script></body></html>'
     os.makedirs('go/'+sid, exist_ok=True); open('go/'+sid+'/index.html','w').write(html_doc)
 def review_html(t):
   """Rating, count, source link and date when verified; otherwise 'no review data yet'.
