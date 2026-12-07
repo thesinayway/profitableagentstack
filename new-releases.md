@@ -9,7 +9,7 @@ license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" a
 
 Updated 2026-12-07. The latest AI GTM tool releases and price changes we have logged, newest first, each with a source link.
 
-**2026-12-07** — Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages; Surfer, Lightfield, Copper, Pipedrive and Otterly.AI could not be matched and keep their prior check date. [Source](https://profitableagentstack.com/methodology)
+**2026-12-07** — Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages. A same-day official-page check confirmed Surfer Discovery $49/mo, Copper Basic $23 and Pipedrive Lite $14 per seat/mo billed annually, and updated Lightfield's entry to Pro $999/mo per workspace billed annually (the $89 Starter is no longer listed). AthenaHQ Starter remains $295/mo; $300 on the vendor page is monthly free credit, not the plan price. Otterly.AI could not be re-checked (homepage unreachable). [Source](https://profitableagentstack.com/methodology)
 
 **2026-11-23** — Scoring: verified G2 ratings now cover 64 of 72 listed tools (batches 1-4, checked 2026-11-23). Eight tools still have no dated G2 rating and stay labeled "no review data yet." Typefully's public G2 card is 0.5/5 from 1 review and is included with the usual Bayesian shrink. Apollo (built-in CRM) reuses Apollo's G2 listing, noted on the card. [Source](https://profitableagentstack.com/methodology)
 

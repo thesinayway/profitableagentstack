@@ -181,7 +181,7 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Price: Starter Suite $25/user/mo (billed monthly or annually); Pro Suite $100 (billed annually, contract); Core $195 (replaces Enterprise Edition), Advanced $395, Max $550 per user/mo billed annually. Free Suite listed at $0 (limits not verified) (entry USD 25/mo)
 - Last verified: 2026-12-07
 - Pricing source: https://www.salesforce.com/sales/pricing/
-- Scores: fit 5/5 (editorial), cost 83, sentiment 70, value 89
+- Scores: fit 5/5 (editorial), cost 98, sentiment 70, value 93
 - Reviews: G2 4.4/5 from 27,595 reviews, checked 2026-11-23 (https://www.g2.com/products/salesforce-sales-cloud/reviews)
 - CRM pick for: Large / multi-team
 - Vendor site: https://www.salesforce.com/sales/
@@ -200,7 +200,7 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Use case: Content optimization (content-optimization)
 - Fits GTM team sizes: Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people), Scaling (16–40 GTM people), Large / multi-team (40+ GTM people)
 - Price: Discovery $49/mo, AI Visibility $82/mo, Standard $99/mo, Pro $182/mo, Peace of Mind $299/mo (page lists "USD per month", billed yearly) (entry USD 49/mo)
-- Last verified: 2026-11-23
+- Last verified: 2026-12-07
 - Pricing source: https://surfer.ai/pricing/
 - Scores: fit 4/5 (editorial), cost 100, sentiment 88, value 88 (best value in its use case)
 - Reviews: G2 4.8/5 from 548 reviews, checked 2026-11-23 (https://www.g2.com/products/surfer-surfer/reviews)
@@ -238,6 +238,16 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Vendor site: https://fullenrich.com/
 - Sign up (affiliate link, disclosed): https://profitableagentstack.com/go/fullenrich/
 - Page: https://profitableagentstack.com/use-cases/enrichment#fullenrich
+### Close
+- Use case: CRM & pipeline (crm)
+- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
+- Price: No free plan (14-day trial). Solo $9/mo (1 user), Essentials $35, Growth $99, Scale $139 per user/mo billed annually; monthly $19, $49, $109, $149. Calling/SMS usage-based (entry USD 9/mo)
+- Last verified: 2026-12-07
+- Pricing source: https://www.close.com/pricing
+- Scores: fit 4/5 (editorial), cost 99, sentiment 85, value 87
+- Reviews: G2 4.7/5 from 2,169 reviews, checked 2026-11-23 (https://www.g2.com/products/close/reviews)
+- Vendor site: https://www.close.com/
+- Page: https://profitableagentstack.com/use-cases/crm#close
 ### Descript
 - Use case: Design & video (design-video)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
@@ -357,16 +367,6 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - In our recommended stacks: Solo founder, Small GTM team, Early scaling, Scaling, Large / multi-team
 - Vendor site: https://marketingplatform.google.com/about/analytics/
 - Page: https://profitableagentstack.com/use-cases/web-analytics#google-analytics
-### Close
-- Use case: CRM & pipeline (crm)
-- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
-- Price: No free plan (14-day trial). Solo $9/mo (1 user), Essentials $35, Growth $99, Scale $139 per user/mo billed annually; monthly $19, $49, $109, $149. Calling/SMS usage-based (entry USD 9/mo)
-- Last verified: 2026-12-07
-- Pricing source: https://www.close.com/pricing
-- Scores: fit 4/5 (editorial), cost 94, sentiment 85, value 85
-- Reviews: G2 4.7/5 from 2,169 reviews, checked 2026-11-23 (https://www.g2.com/products/close/reviews)
-- Vendor site: https://www.close.com/
-- Page: https://profitableagentstack.com/use-cases/crm#close
 ### Smartlead
 - Use case: Outbound email / sequencing (outbound-email)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
@@ -444,6 +444,16 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Vendor site: https://kit.com/
 - Sign up (affiliate link, disclosed): https://profitableagentstack.com/go/kit/
 - Page: https://profitableagentstack.com/use-cases/newsletters#kit
+### Pipedrive
+- Use case: CRM & pipeline (crm)
+- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people), Scaling (16–40 GTM people)
+- Price: No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99 (entry USD 14/mo)
+- Last verified: 2026-12-07
+- Pricing source: https://www.pipedrive.com/en/pricing
+- Scores: fit 4/5 (editorial), cost 99, sentiment 65, value 83
+- Reviews: G2 4.3/5 from 5,131 reviews, checked 2026-11-23 (https://www.g2.com/products/pipedrive/reviews)
+- Vendor site: https://www.pipedrive.com/
+- Page: https://profitableagentstack.com/use-cases/crm#pipedrive
 ### Attio
 - Use case: CRM & pipeline (crm)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
@@ -497,16 +507,6 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - In our recommended stacks: Early scaling, Scaling, Large / multi-team
 - Vendor site: https://peec.ai/
 - Page: https://profitableagentstack.com/use-cases/aeo#peec-ai
-### Pipedrive
-- Use case: CRM & pipeline (crm)
-- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people), Scaling (16–40 GTM people)
-- Price: No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99 (entry USD 14/mo)
-- Last verified: 2026-11-23
-- Pricing source: https://www.pipedrive.com/en/pricing
-- Scores: fit 4/5 (editorial), cost 91, sentiment 65, value 80
-- Reviews: G2 4.3/5 from 5,131 reviews, checked 2026-11-23 (https://www.g2.com/products/pipedrive/reviews)
-- Vendor site: https://www.pipedrive.com/
-- Page: https://profitableagentstack.com/use-cases/crm#pipedrive
 ### Apollo (built-in CRM)
 - Use case: CRM & pipeline (crm)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people)
@@ -528,6 +528,16 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Vendor site: https://otterly.ai/
 - Sign up (affiliate link, disclosed): https://profitableagentstack.com/go/otterly-ai/
 - Page: https://profitableagentstack.com/use-cases/aeo#otterly-ai
+### Copper
+- Use case: CRM & pipeline (crm)
+- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
+- Price: Basic $23, Professional $59, Business $99 per seat/mo paid annually; monthly $29, $69, $134. Free trial; no free plan. Built for Google Workspace (entry USD 23/mo)
+- Last verified: 2026-12-07
+- Pricing source: https://www.copper.com/pricing
+- Scores: fit 3/5 (editorial), cost 99, sentiment 75, value 75
+- Reviews: G2 4.5/5 from 1,158 reviews, checked 2026-11-23 (https://www.g2.com/products/copper/reviews)
+- Vendor site: https://www.copper.com/
+- Page: https://profitableagentstack.com/use-cases/crm#copper
 ### Regie.ai
 - Use case: AI SDR / agentic SDR (ai-sdr)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
@@ -538,6 +548,16 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Reviews: G2 4.4/5 from 355 reviews, checked 2026-11-23 (https://www.g2.com/products/regie-ai/reviews)
 - Vendor site: https://www.regie.ai/
 - Page: https://profitableagentstack.com/use-cases/ai-sdr#regie-ai
+### folk
+- Use case: CRM & pipeline (crm)
+- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people)
+- Price: Standard $24, Premium $48 per member/mo billed yearly ($30, $60 monthly); Enterprise from $80 yearly ($100 monthly). Free trial; no free plan shown (entry USD 24/mo)
+- Last verified: 2026-12-07
+- Pricing source: https://www.folk.app/pricing
+- Scores: fit 3/5 (editorial), cost 99, sentiment 74, value 74
+- Reviews: G2 4.5/5 from 347 reviews, checked 2026-11-23 (https://www.g2.com/products/folk-folk/reviews)
+- Vendor site: https://www.folk.app/
+- Page: https://profitableagentstack.com/use-cases/crm#folk
 ### Plausible
 - Use case: Web analytics (web-analytics)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
@@ -588,26 +608,6 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Reviews: G2 4.6/5 from 74 reviews, checked 2026-11-23 (https://www.g2.com/products/scrunch-ai/reviews)
 - Vendor site: https://scrunch.com/
 - Page: https://profitableagentstack.com/use-cases/aeo#scrunch
-### folk
-- Use case: CRM & pipeline (crm)
-- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people)
-- Price: Standard $24, Premium $48 per member/mo billed yearly ($30, $60 monthly); Enterprise from $80 yearly ($100 monthly). Free trial; no free plan shown (entry USD 24/mo)
-- Last verified: 2026-12-07
-- Pricing source: https://www.folk.app/pricing
-- Scores: fit 3/5 (editorial), cost 84, sentiment 74, value 70
-- Reviews: G2 4.5/5 from 347 reviews, checked 2026-11-23 (https://www.g2.com/products/folk-folk/reviews)
-- Vendor site: https://www.folk.app/
-- Page: https://profitableagentstack.com/use-cases/crm#folk
-### Copper
-- Use case: CRM & pipeline (crm)
-- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people)
-- Price: Basic $23, Professional $59, Business $99 per seat/mo paid annually; monthly $29, $69, $134. Free trial; no free plan. Built for Google Workspace (entry USD 23/mo)
-- Last verified: 2026-11-23
-- Pricing source: https://www.copper.com/pricing
-- Scores: fit 3/5 (editorial), cost 84, sentiment 75, value 70
-- Reviews: G2 4.5/5 from 1,158 reviews, checked 2026-11-23 (https://www.g2.com/products/copper/reviews)
-- Vendor site: https://www.copper.com/
-- Page: https://profitableagentstack.com/use-cases/crm#copper
 ### Postiz
 - Use case: Social scheduling (social-scheduling)
 - Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people), Early scaling (6–15 GTM people), Scaling (16–40 GTM people), Large / multi-team (40+ GTM people)
@@ -692,13 +692,13 @@ When a dated G2 rating is on file: value_score (0-100) = round(0.5 x fit + 0.3 x
 - Page: https://profitableagentstack.com/use-cases/ai-sdr#amplemarket
 ### Lightfield
 - Use case: CRM & pipeline (crm)
-- Fits GTM team sizes: Solo founder (1 GTM person), Small GTM team (2–5 GTM people)
-- Price: Starter $89/user/mo billed monthly (up to 3 seats); Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan (entry USD 89/mo)
-- Last verified: 2026-11-30
-- Pricing source: https://lightfield.app/pricing
+- Fits GTM team sizes: Early scaling (6–15 GTM people), Scaling (16–40 GTM people)
+- Price: Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan (entry USD 999/mo)
+- Last verified: 2026-12-07
+- Pricing source: https://lightfield.com/pricing
 - Scores: fit 3/5 (editorial), cost 40, sentiment 72, value 56
 - Reviews: G2 5.0/5 from 12 reviews, checked 2026-11-23 (https://www.g2.com/products/lightfield/reviews)
-- Vendor site: https://lightfield.app/
+- Vendor site: https://lightfield.com/
 - Page: https://profitableagentstack.com/use-cases/crm#lightfield
 ### Alsona
 - Use case: LinkedIn outreach (linkedin)
@@ -2112,7 +2112,7 @@ Sponsorships and affiliate links do not change scores, prices or order.
 
 Updated 2026-12-07. The latest AI GTM tool releases and price changes we have logged, newest first, each with a source link.
 
-**2026-12-07** — Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages; Surfer, Lightfield, Copper, Pipedrive and Otterly.AI could not be matched and keep their prior check date. [Source](https://profitableagentstack.com/methodology)
+**2026-12-07** — Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages. A same-day official-page check confirmed Surfer Discovery $49/mo, Copper Basic $23 and Pipedrive Lite $14 per seat/mo billed annually, and updated Lightfield's entry to Pro $999/mo per workspace billed annually (the $89 Starter is no longer listed). AthenaHQ Starter remains $295/mo; $300 on the vendor page is monthly free credit, not the plan price. Otterly.AI could not be re-checked (homepage unreachable). [Source](https://profitableagentstack.com/methodology)
 
 **2026-11-23** — Scoring: verified G2 ratings now cover 64 of 72 listed tools (batches 1-4, checked 2026-11-23). Eight tools still have no dated G2 rating and stay labeled "no review data yet." Typefully's public G2 card is 0.5/5 from 1 review and is included with the usual Bayesian shrink. Apollo (built-in CRM) reuses Apollo's G2 listing, noted on the card. [Source](https://profitableagentstack.com/methodology)
 

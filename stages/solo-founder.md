@@ -234,6 +234,20 @@ No review data yet · [See reviews on G2](https://www.g2.com/products/unify-unif
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.unifygtm.com/pricing)
 
+### [Close](https://www.close.com/)
+
+CRM & pipeline
+
+Value score: 87
+
+No free plan (14-day trial). Solo $9/mo (1 user), Essentials $35, Growth $99, Scale $139 per user/mo billed annually; monthly $19, $49, $109, $149. Calling/SMS usage-based
+
+Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
+
+[G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.close.com/pricing)
+
 ### [Descript](https://profitableagentstack.com/go/descript/) affiliate
 
 Design & video
@@ -354,20 +368,6 @@ Fit 4/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling, Sc
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://marketingplatform.google.com/about/analytics/)
 
-### [Close](https://www.close.com/)
-
-CRM & pipeline
-
-Value score: 85
-
-No free plan (14-day trial). Solo $9/mo (1 user), Essentials $35, Growth $99, Scale $139 per user/mo billed annually; monthly $19, $49, $109, $149. Calling/SMS usage-based
-
-Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
-
-[G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
-
-Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.close.com/pricing)
-
 ### [Smartlead](https://profitableagentstack.com/go/smartlead/) affiliate
 
 Outbound email / sequencing
@@ -460,6 +460,20 @@ Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://kit.com/pricing)
 
+### [Pipedrive](https://www.pipedrive.com/)
+
+CRM & pipeline
+
+Value score: 83
+
+No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99
+
+Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Scaling
+
+[G2 4.3/5 · 5,131 reviews · checked 2026-11-23](https://www.g2.com/products/pipedrive/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.pipedrive.com/en/pricing)
+
 ### [Attio](https://attio.com/)
 
 CRM & pipeline
@@ -488,20 +502,6 @@ Fit 4/5 (editorial) · sentiment 61 · Fits: Solo, Small team, Early scaling
 
 Prices as of 2026-11-16, verify with vendor. [Pricing source](https://typefully.com/pricing)
 
-### [Pipedrive](https://www.pipedrive.com/)
-
-CRM & pipeline
-
-Value score: 80
-
-No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99
-
-Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Scaling
-
-[G2 4.3/5 · 5,131 reviews · checked 2026-11-23](https://www.g2.com/products/pipedrive/reviews)
-
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.pipedrive.com/en/pricing)
-
 ### [Apollo (built-in CRM)](https://www.apollo.io/)
 
 CRM & pipeline
@@ -516,6 +516,20 @@ Fit 3/5 (editorial) · sentiment 85 · Fits: Solo, Small team
 
 Prices as of 2026-11-10, verify with vendor. [Pricing source](https://www.apollo.io/pricing)
 
+### [Copper](https://www.copper.com/)
+
+CRM & pipeline
+
+Value score: 75
+
+Basic $23, Professional $59, Business $99 per seat/mo paid annually; monthly $29, $69, $134. Free trial; no free plan. Built for Google Workspace
+
+Fit 3/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
+
+[G2 4.5/5 · 1,158 reviews · checked 2026-11-23](https://www.g2.com/products/copper/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.copper.com/pricing)
+
 ### [Regie.ai](https://www.regie.ai/)
 
 AI SDR / agentic SDR
@@ -529,6 +543,20 @@ Fit 3/5 (editorial) · sentiment 69 · Fits: Solo, Small team, Early scaling
 [G2 4.4/5 · 355 reviews · checked 2026-11-23](https://www.g2.com/products/regie-ai/reviews)
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.regie.ai/pricing)
+
+### [folk](https://www.folk.app/)
+
+CRM & pipeline
+
+Value score: 74
+
+Standard $24, Premium $48 per member/mo billed yearly ($30, $60 monthly); Enterprise from $80 yearly ($100 monthly). Free trial; no free plan shown
+
+Fit 3/5 (editorial) · sentiment 74 · Fits: Solo, Small team
+
+[G2 4.5/5 · 347 reviews · checked 2026-11-23](https://www.g2.com/products/folk-folk/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.folk.app/pricing)
 
 ### [Plausible](https://plausible.io/)
 
@@ -585,34 +613,6 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 No review data yet
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.rox.com/pricing)
-
-### [folk](https://www.folk.app/)
-
-CRM & pipeline
-
-Value score: 70
-
-Standard $24, Premium $48 per member/mo billed yearly ($30, $60 monthly); Enterprise from $80 yearly ($100 monthly). Free trial; no free plan shown
-
-Fit 3/5 (editorial) · sentiment 74 · Fits: Solo, Small team
-
-[G2 4.5/5 · 347 reviews · checked 2026-11-23](https://www.g2.com/products/folk-folk/reviews)
-
-Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.folk.app/pricing)
-
-### [Copper](https://www.copper.com/)
-
-CRM & pipeline
-
-Value score: 70
-
-Basic $23, Professional $59, Business $99 per seat/mo paid annually; monthly $29, $69, $134. Free trial; no free plan. Built for Google Workspace
-
-Fit 3/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
-
-[G2 4.5/5 · 1,158 reviews · checked 2026-11-23](https://www.g2.com/products/copper/reviews)
-
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.copper.com/pricing)
 
 ### [Postiz](https://postiz.com/)
 
@@ -671,20 +671,6 @@ Fit 3/5 (editorial) · Fits: Solo, Small team, Early scaling
 No review data yet
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://needle.app/pricing)
-
-### [Lightfield](https://lightfield.app/)
-
-CRM & pipeline
-
-Value score: 56
-
-Starter $89/user/mo billed monthly (up to 3 seats); Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan
-
-Fit 3/5 (editorial) · sentiment 72 · Fits: Solo, Small team
-
-[G2 5.0/5 · 12 reviews · checked 2026-11-23](https://www.g2.com/products/lightfield/reviews)
-
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://lightfield.app/pricing)
 
 ### [Alsona](https://www.alsona.com/)
 

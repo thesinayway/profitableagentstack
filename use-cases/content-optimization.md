@@ -29,7 +29,7 @@ Fit 4/5 (editorial) · sentiment 88 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.8/5 · 548 reviews · checked 2026-11-23](https://www.g2.com/products/surfer-surfer/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://surfer.ai/pricing/)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://surfer.ai/pricing/)
 
 ## FAQ
 

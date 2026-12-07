@@ -224,7 +224,7 @@ Prices as of 2026-11-10, verify with vendor. [Pricing source](https://www.hubspo
 
 CRM & pipeline
 
-Value score: 89
+Value score: 93
 
 CRM pick: Large / multi-team
 
@@ -266,7 +266,7 @@ Fit 4/5 (editorial) · sentiment 88 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.8/5 · 548 reviews · checked 2026-11-23](https://www.g2.com/products/surfer-surfer/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://surfer.ai/pricing/)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://surfer.ai/pricing/)
 
 ### [CapCut](https://www.capcut.com/)
 
@@ -313,6 +313,20 @@ Fit 4/5 (editorial) · sentiment 86 · Fits: Small team, Early scaling, Scaling,
 [G2 4.8/5 · 266 reviews · checked 2026-11-23](https://www.g2.com/products/fullenrich/reviews)
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://fullenrich.com/pricing)
+
+### [Close](https://www.close.com/)
+
+CRM & pipeline
+
+Value score: 87
+
+No free plan (14-day trial). Solo $9/mo (1 user), Essentials $35, Growth $99, Scale $139 per user/mo billed annually; monthly $19, $49, $109, $149. Calling/SMS usage-based
+
+Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
+
+[G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.close.com/pricing)
 
 ### [Descript](https://profitableagentstack.com/go/descript/) affiliate
 
@@ -464,20 +478,6 @@ Fit 4/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling, Sc
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://marketingplatform.google.com/about/analytics/)
 
-### [Close](https://www.close.com/)
-
-CRM & pipeline
-
-Value score: 85
-
-No free plan (14-day trial). Solo $9/mo (1 user), Essentials $35, Growth $99, Scale $139 per user/mo billed annually; monthly $19, $49, $109, $149. Calling/SMS usage-based
-
-Fit 4/5 (editorial) · sentiment 85 · Fits: Solo, Small team, Early scaling
-
-[G2 4.7/5 · 2,169 reviews · checked 2026-11-23](https://www.g2.com/products/close/reviews)
-
-Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.close.com/pricing)
-
 ### [Smartlead](https://profitableagentstack.com/go/smartlead/) affiliate
 
 Outbound email / sequencing
@@ -586,6 +586,20 @@ Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://kit.com/pricing)
 
+### [Pipedrive](https://www.pipedrive.com/)
+
+CRM & pipeline
+
+Value score: 83
+
+No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99
+
+Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Scaling
+
+[G2 4.3/5 · 5,131 reviews · checked 2026-11-23](https://www.g2.com/products/pipedrive/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.pipedrive.com/en/pricing)
+
 ### [Attio](https://attio.com/)
 
 CRM & pipeline
@@ -660,20 +674,6 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Early scaling, Scaling, Large / mul
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://peec.ai/pricing)
 
-### [Pipedrive](https://www.pipedrive.com/)
-
-CRM & pipeline
-
-Value score: 80
-
-No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99
-
-Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Scaling
-
-[G2 4.3/5 · 5,131 reviews · checked 2026-11-23](https://www.g2.com/products/pipedrive/reviews)
-
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.pipedrive.com/en/pricing)
-
 ### [Otterly.AI](https://profitableagentstack.com/go/otterly-ai/) affiliate
 
 AEO (AI search visibility)
@@ -687,6 +687,20 @@ Fit 3/5 (editorial) · sentiment 75 · Fits: Early scaling, Scaling
 [G2 4.7/5 · 53 reviews · checked 2026-11-23](https://www.g2.com/products/otterlyai/reviews)
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://otterly.ai/pricing)
+
+### [Copper](https://www.copper.com/)
+
+CRM & pipeline
+
+Value score: 75
+
+Basic $23, Professional $59, Business $99 per seat/mo paid annually; monthly $29, $69, $134. Free trial; no free plan. Built for Google Workspace
+
+Fit 3/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
+
+[G2 4.5/5 · 1,158 reviews · checked 2026-11-23](https://www.g2.com/products/copper/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.copper.com/pricing)
 
 ### [Regie.ai](https://www.regie.ai/)
 
@@ -771,20 +785,6 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Early scaling, Scaling, Large / mul
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/scrunch-ai/reviews)
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://scrunch.com/pricing)
-
-### [Copper](https://www.copper.com/)
-
-CRM & pipeline
-
-Value score: 70
-
-Basic $23, Professional $59, Business $99 per seat/mo paid annually; monthly $29, $69, $134. Free trial; no free plan. Built for Google Workspace
-
-Fit 3/5 (editorial) · sentiment 75 · Fits: Solo, Small team, Early scaling
-
-[G2 4.5/5 · 1,158 reviews · checked 2026-11-23](https://www.g2.com/products/copper/reviews)
-
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.copper.com/pricing)
 
 ### [Postiz](https://postiz.com/)
 
@@ -885,6 +885,20 @@ Fit 3/5 (editorial) · sentiment 79 · Fits: Early scaling, Scaling
 [G2 4.6/5 · 720 reviews · checked 2026-11-23](https://www.g2.com/products/amplemarket/reviews)
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.amplemarket.com/pricing)
+
+### [Lightfield](https://lightfield.com/)
+
+CRM & pipeline
+
+Value score: 56
+
+Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan
+
+Fit 3/5 (editorial) · sentiment 72 · Fits: Early scaling, Scaling
+
+[G2 5.0/5 · 12 reviews · checked 2026-11-23](https://www.g2.com/products/lightfield/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://lightfield.com/pricing)
 
 ### [Alsona](https://www.alsona.com/)
 

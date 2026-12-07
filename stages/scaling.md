@@ -208,7 +208,7 @@ Prices as of 2026-11-10, verify with vendor. [Pricing source](https://www.hubspo
 
 CRM & pipeline
 
-Value score: 89
+Value score: 93
 
 CRM pick: Large / multi-team
 
@@ -250,7 +250,7 @@ Fit 4/5 (editorial) · sentiment 88 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.8/5 · 548 reviews · checked 2026-11-23](https://www.g2.com/products/surfer-surfer/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://surfer.ai/pricing/)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://surfer.ai/pricing/)
 
 ### [FullEnrich](https://profitableagentstack.com/go/fullenrich/) affiliate
 
@@ -406,6 +406,20 @@ Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Sc
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://buffer.com/pricing)
 
+### [Pipedrive](https://www.pipedrive.com/)
+
+CRM & pipeline
+
+Value score: 83
+
+No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99
+
+Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Scaling
+
+[G2 4.3/5 · 5,131 reviews · checked 2026-11-23](https://www.g2.com/products/pipedrive/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.pipedrive.com/en/pricing)
+
 ### [HeyReach](https://profitableagentstack.com/go/heyreach/) affiliate
 
 LinkedIn outreach
@@ -451,20 +465,6 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Early scaling, Scaling, Large / mul
 [G2 4.7/5 · 21 reviews · checked 2026-11-23](https://www.g2.com/products/peec-ai/reviews)
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://peec.ai/pricing)
-
-### [Pipedrive](https://www.pipedrive.com/)
-
-CRM & pipeline
-
-Value score: 80
-
-No free plan (14-day trial). Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/mo billed annually; monthly billing $24, $49, $79, $99
-
-Fit 4/5 (editorial) · sentiment 65 · Fits: Solo, Small team, Early scaling, Scaling
-
-[G2 4.3/5 · 5,131 reviews · checked 2026-11-23](https://www.g2.com/products/pipedrive/reviews)
-
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.pipedrive.com/en/pricing)
 
 ### [Otterly.AI](https://profitableagentstack.com/go/otterly-ai/) affiliate
 
@@ -565,6 +565,20 @@ Fit 3/5 (editorial) · sentiment 79 · Fits: Early scaling, Scaling
 [G2 4.6/5 · 720 reviews · checked 2026-11-23](https://www.g2.com/products/amplemarket/reviews)
 
 Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.amplemarket.com/pricing)
+
+### [Lightfield](https://lightfield.com/)
+
+CRM & pipeline
+
+Value score: 56
+
+Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan
+
+Fit 3/5 (editorial) · sentiment 72 · Fits: Early scaling, Scaling
+
+[G2 5.0/5 · 12 reviews · checked 2026-11-23](https://www.g2.com/products/lightfield/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://lightfield.com/pricing)
 
 ### [EmailBison](https://emailbison.com/)
 

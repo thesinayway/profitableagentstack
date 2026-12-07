@@ -326,14 +326,14 @@
    "tool_ids": [
     "hubspot-sales-hub",
     "salesforce-sales-cloud",
-    "bigin-by-zoho",
     "close",
+    "bigin-by-zoho",
+    "pipedrive",
     "attio",
     "zoho-crm",
-    "pipedrive",
     "apollo-built-in-crm",
-    "folk",
     "copper",
+    "folk",
     "lightfield",
     "day-ai"
    ]

@@ -1291,7 +1291,7 @@
     "scaling",
     "large"
    ],
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "reviews": {
     "g2_rating": 4.8,
     "g2_review_count": 548,
@@ -2808,12 +2808,12 @@
    "logo": "/assets/logos/pipedrive.com.png",
    "homepage_url": "https://www.pipedrive.com/",
    "affiliate_url": "",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "price_verified": true,
-   "cost_score": 91,
+   "cost_score": 99,
    "sentiment_score": 65,
    "has_review_data": true,
-   "value_score": 80,
+   "value_score": 83,
    "vendor_url": "https://www.pipedrive.com/",
    "link_is_affiliate": false,
    "affiliate_link": null
@@ -2899,10 +2899,10 @@
    "affiliate_url": "",
    "checked": "2026-12-07",
    "price_verified": true,
-   "cost_score": 84,
+   "cost_score": 99,
    "sentiment_score": 74,
    "has_review_data": true,
-   "value_score": 70,
+   "value_score": 74,
    "vendor_url": "https://www.folk.app/",
    "link_is_affiliate": false,
    "affiliate_link": null
@@ -2944,10 +2944,10 @@
    "affiliate_url": "",
    "checked": "2026-12-07",
    "price_verified": true,
-   "cost_score": 94,
+   "cost_score": 99,
    "sentiment_score": 85,
    "has_review_data": true,
-   "value_score": 85,
+   "value_score": 87,
    "vendor_url": "https://www.close.com/",
    "link_is_affiliate": false,
    "affiliate_link": null
@@ -3076,12 +3076,12 @@
    "logo": "/assets/logos/copper.com.png",
    "homepage_url": "https://www.copper.com/",
    "affiliate_url": "",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "price_verified": true,
-   "cost_score": 84,
+   "cost_score": 99,
    "sentiment_score": 75,
    "has_review_data": true,
-   "value_score": 70,
+   "value_score": 75,
    "vendor_url": "https://www.copper.com/",
    "link_is_affiliate": false,
    "affiliate_link": null
@@ -3123,10 +3123,10 @@
    "affiliate_url": "",
    "checked": "2026-12-07",
    "price_verified": true,
-   "cost_score": 83,
+   "cost_score": 98,
    "sentiment_score": 70,
    "has_review_data": true,
-   "value_score": 89,
+   "value_score": 93,
    "vendor_url": "https://www.salesforce.com/sales/",
    "link_is_affiliate": false,
    "affiliate_link": null
@@ -3211,14 +3211,14 @@
   {
    "name": "Lightfield",
    "use_case": "crm",
-   "from": 89,
+   "from": 999,
    "status": "published",
-   "price": "Starter $89/user/mo billed monthly (up to 3 seats); Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan",
-   "source": "https://lightfield.app/pricing",
+   "price": "Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan",
+   "source": "https://lightfield.com/pricing",
    "fit_score": 3,
    "stages": [
-    "solo",
-    "small"
+    "early",
+    "scaling"
    ],
    "reviews": {
     "g2_rating": 5.0,
@@ -3240,15 +3240,15 @@
     }
    },
    "logo": "/assets/logos/lightfield.app.png",
-   "homepage_url": "https://lightfield.app/",
+   "homepage_url": "https://lightfield.com/",
    "affiliate_url": "",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "price_verified": true,
    "cost_score": 40,
    "sentiment_score": 72,
    "has_review_data": true,
    "value_score": 56,
-   "vendor_url": "https://lightfield.app/",
+   "vendor_url": "https://lightfield.com/",
    "link_is_affiliate": false,
    "affiliate_link": null
   },
@@ -3352,7 +3352,7 @@
  "releases": [
   {
    "date": "2026-12-07",
-   "text": "Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages; Surfer, Lightfield, Copper, Pipedrive and Otterly.AI could not be matched and keep their prior check date.",
+   "text": "Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages. A same-day official-page check confirmed Surfer Discovery $49/mo, Copper Basic $23 and Pipedrive Lite $14 per seat/mo billed annually, and updated Lightfield's entry to Pro $999/mo per workspace billed annually (the $89 Starter is no longer listed). AthenaHQ Starter remains $295/mo; $300 on the vendor page is monthly free credit, not the plan price. Otterly.AI could not be re-checked (homepage unreachable).",
    "source": "https://profitableagentstack.com/methodology"
   },
   {

@@ -771,7 +771,7 @@
     "scaling",
     "large"
    ],
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "reviews": {
     "g2_rating": null,
     "g2_review_count": null,
@@ -1659,7 +1659,7 @@
    "logo": "/assets/logos/pipedrive.com.png",
    "homepage_url": "https://www.pipedrive.com/",
    "affiliate_url": "",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "price_verified": true
   },
   {
@@ -1807,7 +1807,7 @@
    "logo": "/assets/logos/copper.com.png",
    "homepage_url": "https://www.copper.com/",
    "affiliate_url": "",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "price_verified": true
   },
   {
@@ -1887,14 +1887,14 @@
   {
    "name": "Lightfield",
    "use_case": "crm",
-   "from": 89,
+   "from": 999,
    "status": "published",
-   "price": "Starter $89/user/mo billed monthly (up to 3 seats); Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan",
-   "source": "https://lightfield.app/pricing",
+   "price": "Pro $999/mo per workspace billed annually (5 capture seats, unlimited viewers); Growth $2,999/mo; Enterprise custom. 14-day trial, no free plan",
+   "source": "https://lightfield.com/pricing",
    "fit_score": 3,
    "stages": [
-    "solo",
-    "small"
+    "early",
+    "scaling"
    ],
    "reviews": {
     "g2_rating": null,
@@ -1903,9 +1903,9 @@
     "note": "G2 page not read on G2 directly 2026-11-10, so not shown."
    },
    "logo": "/assets/logos/lightfield.app.png",
-   "homepage_url": "https://lightfield.app/",
+   "homepage_url": "https://lightfield.com/",
    "affiliate_url": "",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "price_verified": true
   },
   {
@@ -1984,7 +1984,7 @@
  "releases": [
   {
    "date": "2026-12-07",
-   "text": "Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages; Surfer, Lightfield, Copper, Pipedrive and Otterly.AI could not be matched and keep their prior check date.",
+   "text": "Added Alsona, Needle and EmailBison with vendor-page prices (checked 2026-12-07). Weekly price check: 24 listed prices re-matched to vendor pages. A same-day official-page check confirmed Surfer Discovery $49/mo, Copper Basic $23 and Pipedrive Lite $14 per seat/mo billed annually, and updated Lightfield's entry to Pro $999/mo per workspace billed annually (the $89 Starter is no longer listed). AthenaHQ Starter remains $295/mo; $300 on the vendor page is monthly free credit, not the plan price. Otterly.AI could not be re-checked (homepage unreachable).",
    "source": "https://profitableagentstack.com/methodology"
   },
   {
