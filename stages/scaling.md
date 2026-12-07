@@ -1,7 +1,7 @@
 ---
 title: AI GTM Stack for Scaling (16–40 GTM people): Cost & Tools | Profitable Agent Stack
 url: https://profitableagentstack.com/stages/scaling
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/stages/scaling)
 ---
 
@@ -13,7 +13,7 @@ license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" a
 
 # Scaling: AI GTM stack for 16–40 GTM people, about $2,193/mo
 
-About $2,193/mo for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 25 GTM people, 10 LinkedIn senders, high email volume (125,000/mo), monthly list prices except Apollo (10 prospecting seats, billed annually); Webflow and Surfer are yearly-billed views. RB2B Pro is a 'from' price. PostHog counted at its free allowance (usage-based beyond it). Peec AI is its Pro monthly list price. Actual cost depends on your usage, billing period, taxes and add-ons.
+About $2,193/mo for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-12-07 (per tool). Assumptions: 25 GTM people, 10 LinkedIn senders, high email volume (125,000/mo), monthly list prices except Apollo (10 prospecting seats, billed annually); Webflow and Surfer are yearly-billed views. RB2B Pro is a 'from' price. PostHog counted at its free allowance (usage-based beyond it). Peec AI is its Pro monthly list price. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ## Who this is for
 
@@ -31,7 +31,7 @@ One tool per job, no paid overlap. Each pick weighs two things: its value score 
 | **Sales stack** | | | | |
 | List building & lead data | **[Apollo](https://www.apollo.io/)** value 97 · best in category | Basic, 10 seats × $49 (billed annually) | $490 | Free is for 'exploring or very light usage' per Apollo, so we count Basic for the 10 people who prospect ($49/seat/mo billed annually, credits pooled across the team). 28% of Apollo's 9,858 G2 reviewers are mid-market (51-1,000 employees), roughly 2,800 reviewers. Professional ($79) adds waterfall enrichment, which overlaps Hunter, so it is not counted. Confirm seats and credits with the vendor. |
 | Enrichment & verification | **[Hunter](https://hunter.io/)** value 84 | Scale | $299 | Largest listed tier; unlimited team members share one credit pool, so no per-seat cost. G2 shows 31.9% of Hunter's 659 reviewers are mid-market (about 210) versus 24.8% of Clay's 234 (about 58), so Clay is not clearly the mid-market pick. Step up to Clay Growth ($495/mo monthly list) when RevOps needs CRM auto-sync, phone numbers and signals; the Large stack uses Clay. |
-| Outbound email / sequencing | **[Instantly](https://instantly.ai/)** value 93 · best in category | Outreach Hypergrowth (125,000 emails/mo) | $97 | Cost-first pick at this volume. Test its admin and role controls in the trial; Reply.io, Salesloft or Outreach are the step-ups when you need org-level roles and a sales-engagement suite (see Large). |
+| Outbound email / sequencing | **[Instantly](https://instantly.ai/)** value 98 · best in category | Outreach Hypergrowth (125,000 emails/mo) | $97 | Cost-first pick at this volume. Test its admin and role controls in the trial; Reply.io, Salesloft or Outreach are the step-ups when you need org-level roles and a sales-engagement suite (see Large). |
 | LinkedIn outreach | **[HeyReach](https://profitableagentstack.com/go/heyreach/) affiliate** value 81 | Growth $79 × 10 senders | $790 | Multi-seat: its help center documents Admin and Member roles with per-feature permissions. |
 | Signals, intent & analytics | **[RB2B](https://profitableagentstack.com/go/rb2b/) affiliate** value 85 · best in category | Pro (from $149) | from $149 | Signals are core at this size. RB2B Pro is the lowest-cost listed paid tier; Common Room ($2,500/mo) is the step-up for community and multi-channel signals. |
 | Product & funnel analytics | **[PostHog](https://posthog.com/)** value 85 · best in category | Free allowance | $0 | Queryable product/funnel analytics. Pipeline and revenue reporting belong in your CRM, which this directory does not cover. |
@@ -45,7 +45,7 @@ One tool per job, no paid overlap. Each pick weighs two things: its value score 
 | Web analytics | **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** value 85 · best in category | Free | $0 | Website traffic and sources. |
 | **Estimated total $2,193 | |** | | |
 
-Math: $490 + $299 + $97 + $790 + $149 + $49 + $245 + $49 + $25 = $2,193.00/mo. Assumptions: 25 GTM people, 10 LinkedIn senders, high email volume (125,000/mo), monthly list prices except Apollo (10 prospecting seats, billed annually); Webflow and Surfer are yearly-billed views. RB2B Pro is a 'from' price. PostHog counted at its free allowance (usage-based beyond it). Peec AI is its Pro monthly list price. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-11-30 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
+Math: $490 + $299 + $97 + $790 + $149 + $49 + $245 + $49 + $25 = $2,193.00/mo. Assumptions: 25 GTM people, 10 LinkedIn senders, high email volume (125,000/mo), monthly list prices except Apollo (10 prospecting seats, billed annually); Webflow and Surfer are yearly-billed views. RB2B Pro is a 'from' price. PostHog counted at its free allowance (usage-based beyond it). Peec AI is its Pro monthly list price. Estimate only; excludes taxes, add-ons, overages and annual discounts. Prices as of 2026-11-02 to 2026-12-07 (per tool), verify with vendor. "from" and "quote" rows are not final prices.
 
 ## CRM for this team size (separate from the stack)
 
@@ -107,6 +107,22 @@ Security and plan statements come from each vendor's own pages and are vendor cl
 [← Early scaling (6–15 GTM people)](https://profitableagentstack.com/stages/early-scaling) · [Large / multi-team (40+ GTM people) →](https://profitableagentstack.com/stages/large-multi-team)
 
 ## All tools that fit this size
+
+### [Instantly](https://instantly.ai/)
+
+Outbound email / sequencing
+
+Value score: 98
+
+Best valueIn our stacks: Small team, Early scaling, Scaling
+
+Outreach: Growth $47/mo (5,000 emails), Hypergrowth $107/mo (125,000 emails, 25,000 contacts), Light Speed $358/mo (500,000 emails); monthly billing view. Credits plans (e.g. Growth Credits $47/mo) are separate
+
+Fit 5/5 (editorial) · sentiment 90 · Fits: Solo, Small team, Early scaling, Scaling, Large / multi-team
+
+[G2 4.8/5 · 4,167 reviews · checked 2026-11-23](https://www.g2.com/products/instantly/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://instantly.ai/pricing)
 
 ### [Apollo](https://www.apollo.io/)
 
@@ -188,22 +204,6 @@ Fit 5/5 (editorial) · sentiment 70 · Fits: Solo, Small team, Early scaling, Sc
 
 Prices as of 2026-11-10, verify with vendor. [Pricing source](https://www.hubspot.com/pricing/sales)
 
-### [Instantly](https://instantly.ai/)
-
-Outbound email / sequencing
-
-Value score: 93
-
-Best valueIn our stacks: Small team, Early scaling, Scaling
-
-Outreach: Growth $47/mo (5,000 emails), Hypergrowth $107/mo (125,000 emails, 25,000 contacts), Light Speed $358/mo (500,000 emails); monthly billing view. Credits plans (e.g. Growth Credits $47/mo) are separate
-
-Fit 5/5 (editorial) · sentiment 90 · Fits: Solo, Small team, Early scaling, Scaling, Large / multi-team
-
-[G2 4.8/5 · 4,167 reviews · checked 2026-11-23](https://www.g2.com/products/instantly/reviews)
-
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://instantly.ai/pricing)
-
 ### [Salesforce Sales Cloud](https://www.salesforce.com/sales/)
 
 CRM & pipeline
@@ -218,7 +218,7 @@ Fit 5/5 (editorial) · sentiment 70 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.4/5 · 27,595 reviews · checked 2026-11-23](https://www.g2.com/products/salesforce-sales-cloud/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.salesforce.com/sales/pricing/)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.salesforce.com/sales/pricing/)
 
 ### [HeyGen](https://www.heygen.com/)
 
@@ -266,6 +266,34 @@ Fit 4/5 (editorial) · sentiment 86 · Fits: Small team, Early scaling, Scaling,
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://fullenrich.com/pricing)
 
+### [lemlist](https://profitableagentstack.com/go/lemlist/) affiliate
+
+Outbound email / sequencing
+
+Value score: 85
+
+Email $69/mo monthly ($55 annual), 50,000 emails/mo; Multichannel $109/mo ($87 annual)
+
+Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling, Large / multi-team
+
+[G2 4.6/5 · 2,790 reviews · checked 2026-11-23](https://www.g2.com/products/lemlist/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
+
+### [Reply.io](https://reply.io/)
+
+Outbound email / sequencing
+
+Value score: 85
+
+Email volume tiers 'starts from' $59 monthly (lower with annual); LinkedIn add-on $69/mo/acct; higher tiers vary
+
+Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling, Large / multi-team
+
+[G2 4.6/5 · 1,572 reviews · checked 2026-11-23](https://www.g2.com/products/reply/reviews)
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://reply.io/pricing/)
+
 ### [RB2B](https://profitableagentstack.com/go/rb2b/) affiliate
 
 Signals, intent & analytics
@@ -312,7 +340,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.5/5 · 564 reviews · checked 2026-11-23](https://www.g2.com/products/circle-so-circle/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://circle.so/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://circle.so/pricing)
 
 ### [Google Analytics](https://marketingplatform.google.com/about/analytics/)
 
@@ -392,7 +420,7 @@ Fit 5/5 (editorial) · sentiment 74 · Fits: Small team, Early scaling, Scaling,
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/heyreach/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.heyreach.io/pricing)
 
 ### [Zoho CRM](https://www.zoho.com/crm/)
 
@@ -422,7 +450,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.7/5 · 21 reviews · checked 2026-11-23](https://www.g2.com/products/peec-ai/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://peec.ai/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://peec.ai/pricing)
 
 ### [Pipedrive](https://www.pipedrive.com/)
 
@@ -452,20 +480,6 @@ Fit 3/5 (editorial) · sentiment 75 · Fits: Early scaling, Scaling
 
 Prices as of 2026-11-23, verify with vendor. [Pricing source](https://otterly.ai/pricing)
 
-### [Reply.io](https://reply.io/)
-
-Outbound email / sequencing
-
-Value score: 74
-
-Email volume tiers 'starts from' $59 monthly (lower with annual); LinkedIn add-on $69/mo/acct; higher tiers vary
-
-Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling, Large / multi-team
-
-[G2 4.6/5 · 1,572 reviews · checked 2026-11-23](https://www.g2.com/products/reply/reviews)
-
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://reply.io/pricing/)
-
 ### [Scrunch](https://scrunch.com/)
 
 AEO (AI search visibility)
@@ -478,21 +492,7 @@ Fit 4/5 (editorial) · sentiment 74 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.6/5 · 74 reviews · checked 2026-11-23](https://www.g2.com/products/scrunch-ai/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://scrunch.com/pricing)
-
-### [lemlist](https://profitableagentstack.com/go/lemlist/) affiliate
-
-Outbound email / sequencing
-
-Value score: 68
-
-Email $69/mo monthly ($55 annual), 50,000 emails/mo; Multichannel $109/mo ($87 annual)
-
-Fit 4/5 (editorial) · sentiment 80 · Fits: Small team, Early scaling, Scaling, Large / multi-team
-
-[G2 4.6/5 · 2,790 reviews · checked 2026-11-23](https://www.g2.com/products/lemlist/reviews)
-
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.lemlist.com/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://scrunch.com/pricing)
 
 ### [Postiz](https://postiz.com/)
 
@@ -508,7 +508,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.8/5 · 51 reviews · checked 2026-11-23](https://www.g2.com/products/postiz/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://postiz.com/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://postiz.com/pricing)
 
 ### [AthenaHQ](https://www.athenahq.ai/)
 
@@ -522,7 +522,7 @@ Fit 4/5 (editorial) · sentiment 78 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.9/5 · 39 reviews · checked 2026-11-23](https://www.g2.com/products/athenahq/reviews)
 
-Prices as of 2026-11-23, verify with vendor. [Pricing source](https://www.athenahq.ai/plans)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.athenahq.ai/plans)
 
 ### [Fathom Analytics](https://usefathom.com/)
 
@@ -536,7 +536,7 @@ Fit 4/5 (editorial) · sentiment 71 · Fits: Solo, Small team, Early scaling, Sc
 
 [G2 4.7/5 · 22 reviews · checked 2026-11-23](https://www.g2.com/products/fathom-analytics/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://usefathom.com/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://usefathom.com/pricing)
 
 ### [Warmly](https://www.warmly.ai/)
 
@@ -550,7 +550,7 @@ Fit 2/5 (editorial) · sentiment 73 · Fits: Early scaling, Scaling, Large / mul
 
 [G2 4.5/5 · 250 reviews · checked 2026-11-23](https://www.g2.com/products/warmly-warmly/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.warmly.ai/pricing)
 
 ### [Amplemarket](https://www.amplemarket.com/)
 
@@ -564,7 +564,21 @@ Fit 3/5 (editorial) · sentiment 79 · Fits: Early scaling, Scaling
 
 [G2 4.6/5 · 720 reviews · checked 2026-11-23](https://www.g2.com/products/amplemarket/reviews)
 
-Prices as of 2026-11-30, verify with vendor. [Pricing source](https://www.amplemarket.com/pricing)
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://www.amplemarket.com/pricing)
+
+### [EmailBison](https://emailbison.com/)
+
+Outbound email / sequencing
+
+Value score: 52
+
+Base plan $599/mo (includes 500,000 emails/mo); no per-seat fees
+
+Fit 3/5 (editorial) · Fits: Early scaling, Scaling, Large / multi-team
+
+No review data yet
+
+Prices as of 2026-12-07, verify with vendor. [Pricing source](https://emailbison.com/pricing)
 
 ### [ZoomInfo](https://www.zoominfo.com/)
 
@@ -746,7 +760,7 @@ Prices as of 2026-11-09, verify with vendor. [Pricing source](https://6sense.com
 
 ### How much does an AI GTM stack cost for 16–40 GTM people (scaling)?
 
-About $2,193/mo for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-11-30 (per tool). Assumptions: 25 GTM people, 10 LinkedIn senders, high email volume (125,000/mo), monthly list prices except Apollo (10 prospecting seats, billed annually); Webflow and Surfer are yearly-billed views. RB2B Pro is a 'from' price. PostHog counted at its free allowance (usage-based beyond it). Peec AI is its Pro monthly list price. Actual cost depends on your usage, billing period, taxes and add-ons.
+About $2,193/mo for our recommended stack, estimated from published list prices as of 2026-11-02 to 2026-12-07 (per tool). Assumptions: 25 GTM people, 10 LinkedIn senders, high email volume (125,000/mo), monthly list prices except Apollo (10 prospecting seats, billed annually); Webflow and Surfer are yearly-billed views. RB2B Pro is a 'from' price. PostHog counted at its free allowance (usage-based beyond it). Peec AI is its Pro monthly list price. Actual cost depends on your usage, billing period, taxes and add-ons.
 
 ### What is included in the recommended stack?
 
@@ -757,4 +771,4 @@ Apollo (List building & lead data), Hunter (Enrichment & verification), Instantl
 No. They are estimates from vendor pricing pages and can change at any time. Always verify with the vendor before buying.
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/scaling
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/stages/scaling

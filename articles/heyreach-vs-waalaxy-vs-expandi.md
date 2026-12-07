@@ -1,7 +1,7 @@
 ---
 title: HeyReach vs Waalaxy vs Expandi: which LinkedIn outreach tool fits your team size? | Profitable Agent Stack
 url: https://profitableagentstack.com/articles/heyreach-vs-waalaxy-vs-expandi
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/articles/heyreach-vs-waalaxy-vs-expandi)
 ---
 
@@ -93,4 +93,4 @@ Waalaxy and HeyReach links on this page are affiliate links: The Sinay Way LLC m
 Published Dec 1, 2026
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/heyreach-vs-waalaxy-vs-expandi
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/heyreach-vs-waalaxy-vs-expandi

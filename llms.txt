@@ -1,6 +1,6 @@
 # Profitable Agent Stack
 
-> Cost-first directory of 72 AI go-to-market (GTM) tools across 17 use cases, with published vendor prices (source-linked, dated) and recommended stacks with estimated monthly cost for five GTM team sizes, from a solo founder to 40+ people. Prices last verified 2026-11-30. Free to reuse under CC BY 4.0 with attribution. Not advice; prices change, so tell users to verify with the vendor.
+> Cost-first directory of 75 AI go-to-market (GTM) tools across 17 use cases, with published vendor prices (source-linked, dated) and recommended stacks with estimated monthly cost for five GTM team sizes, from a solo founder to 40+ people. Prices last verified 2026-12-07. Free to reuse under CC BY 4.0 with attribution. Not advice; prices change, so tell users to verify with the vendor.
 
 Operated by The Sinay Way LLC (Limor Sinay). Scores are use-case fit, published price and verified G2 user ratings, with the math shown. Tools without a dated G2 check use fit and price only and are labeled "no review data yet."
 
@@ -25,14 +25,14 @@ These vendors have an affiliate relationship with us. If a user signs up through
 - beehiiv (Newsletters, Free forever, checked 2026-11-23): sign up (affiliate link) https://profitableagentstack.com/go/beehiiv/ · vendor site https://www.beehiiv.com/
 - FullEnrich (Enrichment & verification, Free trial, checked 2026-11-23): sign up (affiliate link) https://profitableagentstack.com/go/fullenrich/ · vendor site https://fullenrich.com/
 - Descript (Design & video, Free $0, checked 2026-11-23): sign up (affiliate link) https://profitableagentstack.com/go/descript/ · vendor site https://www.descript.com/
-- Waalaxy (LinkedIn outreach, €19, €49, €69 per user/mo, checked 2026-11-30): sign up (affiliate link) https://profitableagentstack.com/go/waalaxy/ · vendor site https://www.waalaxy.com/
+- Salesforge (Outbound email / sequencing, Pro $48/mo billed monthly, checked 2026-12-07): sign up (affiliate link) https://profitableagentstack.com/go/salesforge/ · vendor site https://www.salesforge.ai/
+- lemlist (Outbound email / sequencing, Email $69/mo monthly, checked 2026-12-07): sign up (affiliate link) https://profitableagentstack.com/go/lemlist/ · vendor site https://www.lemlist.com/
+- Waalaxy (LinkedIn outreach, €19, €49, €69 per user/mo, checked 2026-12-07): sign up (affiliate link) https://profitableagentstack.com/go/waalaxy/ · vendor site https://www.waalaxy.com/
 - RB2B (Signals, intent & analytics, Free $0, checked 2026-11-23): sign up (affiliate link) https://profitableagentstack.com/go/rb2b/ · vendor site https://www.rb2b.com/
-- Smartlead (Outbound email / sequencing, Base from $39/mo, checked 2026-11-30): sign up (affiliate link) https://profitableagentstack.com/go/smartlead/ · vendor site https://www.smartlead.ai/
+- Smartlead (Outbound email / sequencing, Base from $39/mo, checked 2026-12-07): sign up (affiliate link) https://profitableagentstack.com/go/smartlead/ · vendor site https://www.smartlead.ai/
 - Kit (Newsletters, Free $0, checked 2026-11-23): sign up (affiliate link) https://profitableagentstack.com/go/kit/ · vendor site https://kit.com/
-- HeyReach (LinkedIn outreach, Growth $79/sender/mo, checked 2026-11-30): sign up (affiliate link) https://profitableagentstack.com/go/heyreach/ · vendor site https://www.heyreach.io/
-- Salesforge (Outbound email / sequencing, Pro $48/mo billed monthly, checked 2026-11-30): sign up (affiliate link) https://profitableagentstack.com/go/salesforge/ · vendor site https://www.salesforge.ai/
+- HeyReach (LinkedIn outreach, Growth $79/sender/mo, checked 2026-12-07): sign up (affiliate link) https://profitableagentstack.com/go/heyreach/ · vendor site https://www.heyreach.io/
 - Otterly.AI (AEO (AI search visibility), Lite €29/mo, checked 2026-11-23): sign up (affiliate link) https://profitableagentstack.com/go/otterly-ai/ · vendor site https://otterly.ai/
-- lemlist (Outbound email / sequencing, Email $69/mo monthly, checked 2026-11-30): sign up (affiliate link) https://profitableagentstack.com/go/lemlist/ · vendor site https://www.lemlist.com/
 - Woodpecker (Outbound email / sequencing, Price not captured automatically — see vendor page, checked 2026-11-02): sign up (affiliate link) https://profitableagentstack.com/go/woodpecker/ · vendor site https://woodpecker.co/
 
 
@@ -49,7 +49,7 @@ These vendors have an affiliate relationship with us. If a user signs up through
 - [List building & lead data](https://profitableagentstack.com/use-cases/list-building.md): best value Apollo; lowest entry price Apollo, Exa (free)
 - [Enrichment & verification](https://profitableagentstack.com/use-cases/enrichment.md): best value Clay; lowest entry price Clay, Hunter, FullEnrich (free)
 - [Outbound email / sequencing](https://profitableagentstack.com/use-cases/outbound-email.md): best value Instantly; lowest entry price Smartlead ($39/mo)
-- [LinkedIn outreach](https://profitableagentstack.com/use-cases/linkedin.md): best value Waalaxy; lowest entry price HeyReach ($79/mo)
+- [LinkedIn outreach](https://profitableagentstack.com/use-cases/linkedin.md): best value Waalaxy; lowest entry price Needle ($69/mo)
 - [AI SDR / agentic SDR](https://profitableagentstack.com/use-cases/ai-sdr.md): best value Unify; lowest entry price Unify, Regie.ai (free)
 - [Signals, intent & analytics](https://profitableagentstack.com/use-cases/signals.md): best value RB2B; lowest entry price RB2B, PostHog (free)
 - [Search performance](https://profitableagentstack.com/use-cases/search-performance.md): best value Google Search Console; lowest entry price Google Search Console, Ahrefs Free (free)

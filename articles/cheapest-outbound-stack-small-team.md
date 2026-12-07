@@ -1,7 +1,7 @@
 ---
 title: Cheapest outbound stack for a 2–5 person GTM team (with the dollar math) | Profitable Agent Stack
 url: https://profitableagentstack.com/articles/cheapest-outbound-stack-small-team
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/articles/cheapest-outbound-stack-small-team)
 ---
 
@@ -82,4 +82,4 @@ Smartlead, Waalaxy, HeyReach, lemlist and Salesforge links on this page are affi
 Published Dec 1, 2026
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/cheapest-outbound-stack-small-team
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/articles/cheapest-outbound-stack-small-team

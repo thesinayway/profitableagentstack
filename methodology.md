@@ -1,7 +1,7 @@
 ---
 title: Scoring Methodology | Profitable Agent Stack
 url: https://profitableagentstack.com/methodology
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/methodology)
 ---
 
@@ -58,4 +58,4 @@ Sum of published monthly list prices for the stated tiers, seats and volumes on 
 Sponsorships and affiliate links do not change scores, prices or order.
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/methodology
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/methodology

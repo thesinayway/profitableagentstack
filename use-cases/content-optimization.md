@@ -1,7 +1,7 @@
 ---
 title: Best Content optimization Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/content-optimization
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/content-optimization)
 ---
 
@@ -39,11 +39,11 @@ Surfer has the highest value score (88) among tools we list, priced at: Discover
 
 ### How much do content optimization tools cost?
 
-Published entry prices for listed tools: Surfer: Discovery $49/mo, AI Visibility $82/mo, Standard $99/mo, Pro $182/mo, Peace of Mind $299/mo (page lists "USD per month", billed yearly). Prices as of 2026-11-30.
+Published entry prices for listed tools: Surfer: Discovery $49/mo, AI Visibility $82/mo, Standard $99/mo, Pro $182/mo, Peace of Mind $299/mo (page lists "USD per month", billed yearly). Prices as of 2026-12-07.
 
 ### What is the cheapest content optimization tool?
 
-By published entry price, Surfer start at $49/mo. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
+By published entry price, Surfer start at $49/mo. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-12-07; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/content-optimization
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/content-optimization

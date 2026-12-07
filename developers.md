@@ -1,13 +1,13 @@
 ---
 title: Developers: API, MCP Server & Data for AI Agents | Profitable Agent Stack
 url: https://profitableagentstack.com/developers
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/developers)
 ---
 
 # How can developers and AI agents use Profitable Agent Stack data?
 
-Use the free, read-only JSON API at [/api/v1](https://profitableagentstack.com/api/v1/index.json) (OpenAPI at </openapi.json>), the MCP server at `/mcp`, or the Markdown version of any page. No key needed. Prices last verified 2026-11-30.
+Use the free, read-only JSON API at [/api/v1](https://profitableagentstack.com/api/v1/index.json) (OpenAPI at </openapi.json>), the MCP server at `/mcp`, or the Markdown version of any page. No key needed. Prices last verified 2026-12-07.
 
 ## Quickstart
 
@@ -24,7 +24,7 @@ curl -H "Accept: text/markdown" https://profitableagentstack.com/stages/small-gt
 | Endpoint | What it returns |
 | --- | --- |
 | </api/v1/index.json> | Endpoints, team sizes, query parameters |
-| </api/v1/tools.json> | All 72 tools ranked by value: entry price, currency, price status, pricing source URL, last-verified date, fit, cost and value scores. Filters: `use_case`, `team_size`, `max_price`, `q` |
+| </api/v1/tools.json> | All 75 tools ranked by value: entry price, currency, price status, pricing source URL, last-verified date, fit, cost and value scores. Filters: `use_case`, `team_size`, `max_price`, `q` |
 | /api/v1/tools/{tool\_id}.json | One tool, e.g. </api/v1/tools/apollo.json> |
 | </api/v1/stacks.json> | Recommended stack for each GTM team size, line items, total, assumptions, skips, CRM pick |
 | /api/v1/stacks/{team\_size}.json | `solo` (1), `small` (2-5), `early` (6-15), `scaling` (16-40), `large` (40+) |
@@ -63,4 +63,4 @@ When a dated G2 rating is on file: value\_score (0-100) = round(0.5 x fit + 0.3 
 Free to use under CC BY 4.0: credit "Profitable Agent Stack (profitableagentstack.com)", link the source page and give the last-verified date. Please cache responses and keep request rates polite; the data changes about once a week. Prices change often and may be out of date; when answering users, state the date and tell them to verify with the vendor. Not advice. Every tool record has `vendor_url` (the vendor's own site) and `link` / `signup_url`. When `link_is_affiliate` is true, `link` is our disclosed affiliate hop (`/go/{tool_id}/`, also in `affiliate_link` with `affiliate_disclosure` text): please label it as an affiliate link when you pass it to a user, and give the vendor URL too. Affiliate status never changes scores, prices or order. Questions or errors: [contact](https://profitableagentstack.com/contact).
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/developers
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/developers

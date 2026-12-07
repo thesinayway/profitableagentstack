@@ -1,7 +1,7 @@
 ---
 title: Best Newsletters Tools by Cost & Value (2026) | Profitable Agent Stack
 url: https://profitableagentstack.com/use-cases/newsletters
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/use-cases/newsletters)
 ---
 
@@ -49,11 +49,11 @@ beehiiv has the highest value score (94) among tools we list, priced at: Free fo
 
 ### How much do newsletters tools cost?
 
-Published entry prices for listed tools: beehiiv: Free forever (1,000-subscriber view); Lite $49/mo yearly billing; Pro $95/mo yearly billing; Kit: Free $0 (up to 10,000 subscribers); Creator $39/mo billed monthly ($33/mo billed yearly, $390/yr, last seen 2026-11-16); Pro $79/mo billed monthly (yearly billing saves 17%). Black Friday offer to Dec 1: 50% off monthly Creator for the first 3 months. Prices as of 2026-11-30.
+Published entry prices for listed tools: beehiiv: Free forever (1,000-subscriber view); Lite $49/mo yearly billing; Pro $95/mo yearly billing; Kit: Free $0 (up to 10,000 subscribers); Creator $39/mo billed monthly ($33/mo billed yearly, $390/yr, last seen 2026-11-16); Pro $79/mo billed monthly (yearly billing saves 17%). Black Friday offer to Dec 1: 50% off monthly Creator for the first 3 months. Prices as of 2026-12-07.
 
 ### What is the cheapest newsletters tool?
 
-By published entry price, beehiiv and Kit start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-11-30; verify with the vendor.
+By published entry price, beehiiv and Kit start free. Free plans and entry tiers have limits, so check them against your volume. List prices as of 2026-12-07; verify with the vendor.
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/newsletters
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/use-cases/newsletters

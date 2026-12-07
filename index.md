@@ -1,7 +1,7 @@
 ---
 title: AI GTM Stacks Scored on Fit, Price and Verified Ratings | Profitable Agent Stack
 url: https://profitableagentstack.com/
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 license: CC BY 4.0 (credit "Profitable Agent Stack (profitableagentstack.com)" and link https://profitableagentstack.com/)
 ---
 
@@ -119,7 +119,7 @@ By how many people do go-to-market: solo founder (1), small GTM team (2–5), ea
 
 ### Where do the prices come from?
 
-From each vendor's own pricing page, with a source link and the date checked (2026-11-30). Tools with no public price are marked contact sales.
+From each vendor's own pricing page, with a source link and the date checked (2026-12-07). Tools with no public price are marked contact sales.
 
 ### What changed in AI GTM tool prices this week?
 
@@ -130,4 +130,4 @@ As of 2026-11-23: re-checked 62 of 72 tools on their vendor pricing pages. Chang
 Yes, when we have a verified public G2 rating with a source link and the date checked. That rating feeds the 20% sentiment part of the value score, shrunk toward a neutral prior when the review count is low. Tools we have not yet checked are labeled "no review data yet" and are scored on fit and cost only. We never create reviews or ratings ourselves.
 
 ---
-Prices are vendor list prices last verified 2026-11-30; verify with the vendor. Not advice. Source: https://profitableagentstack.com/
+Prices are vendor list prices last verified 2026-12-07; verify with the vendor. Not advice. Source: https://profitableagentstack.com/
